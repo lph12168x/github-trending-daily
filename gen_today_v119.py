@@ -64,7 +64,7 @@ STAR_OLD_NEW = {
 # Daily-gain strings embedded in yesterday's Chinese blurbs (always with '+').
 GAIN_OLD_NEW = {
     "+1,595": "+1,422", "+973": "+904", "+839": "+966", "+809": "+759",
-    "+771": "+833", "+790": "+694", "+132": "+119",
+    "+771": "+833", "+790": "+694", "+693": "+689", "+132": "+119",
 }
 
 # Ranking phrases that changed with today's gains (sorted by today's stars).

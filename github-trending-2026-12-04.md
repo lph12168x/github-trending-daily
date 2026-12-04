@@ -55,7 +55,7 @@
 
 ## #7 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-> last30days-skill：AI 智能体研究技能——跨 Reddit、X、YouTube、TikTok、HN、Polymarket 与 15+ 信息源检索任意主题近 30 天动态，并合成有据可查的摘要。连续第十六日在榜，今日涨幅第七（+693），累计 Star 80,334，突破 8 万大关。
+> last30days-skill：AI 智能体研究技能——跨 Reddit、X、YouTube、TikTok、HN、Polymarket 与 15+ 信息源检索任意主题近 30 天动态，并合成有据可查的摘要。连续第十六日在榜，今日涨幅第七（+689），累计 Star 80,334，突破 8 万大关。
 
 - **语言**：Python
 - **总 Stars**：80,334
