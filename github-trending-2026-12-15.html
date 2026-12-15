@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Trending 2026年12月15日 · 每日简报</title>
+  <style>
+:root{
+  --bg:#f6f7f9; --bg-soft:#eceff3; --card:#ffffff; --ink:#0b0f17; --muted:#5a6472;
+  --line:#e5e8ee; --accent:#6d5efc; --accent-2:#13c2a3;
+  --gold:#f6b73c; --silver:#9aa7b8; --bronze:#cd8a5c;
+  --shadow-sm:0 1px 2px rgba(16,24,40,.05); --shadow:0 6px 24px rgba(16,24,40,.08);
+  --shadow-lg:0 16px 40px rgba(16,24,40,.12); --radius:18px;
+}
+[data-theme="dark"]{
+  --bg:#080b10; --bg-soft:#0e131b; --card:#10151e; --ink:#e8edf4; --muted:#8a96a8;
+  --line:#1c2531; --accent:#8b7bff; --accent-2:#22d3b0;
+  --gold:#ffcc5c; --silver:#aab6c6; --bronze:#d99a6c;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.3); --shadow:0 8px 28px rgba(0,0,0,.4);
+  --shadow-lg:0 18px 44px rgba(0,0,0,.5); --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC',Helvetica,Arial,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;
+  transition:background .3s,color .3s;min-height:100vh}
+a{color:inherit}
+.toggle{position:absolute;top:20px;right:22px;z-index:3;display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;padding:8px 14px;
+  border-radius:999px;cursor:pointer;font-size:.85rem;font-weight:600;transition:.2s}
+.toggle:hover{background:rgba(255,255,255,.18)}
+.hero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:74px 24px 60px;
+  background:
+    radial-gradient(900px 420px at 12% -30%, rgba(109,94,252,.35), transparent 60%),
+    radial-gradient(820px 420px at 92% -10%, rgba(19,194,163,.28), transparent 55%),
+    linear-gradient(135deg,#0a0e16 0%,#0f1420 55%,#0a0e16 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:46px 46px;
+  -webkit-mask-image:radial-gradient(720px 380px at 50% 0%,#000,transparent 75%);
+          mask-image:radial-gradient(720px 380px at 50% 0%,#000,transparent 75%)}
+.hero-inner{position:relative;z-index:1;max-width:920px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.14em;
+  text-transform:uppercase;color:rgba(255,255,255,.72);background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.16);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:2.6rem;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;
+  background:linear-gradient(180deg,#fff,#cdd3e0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{color:rgba(255,255,255,.74);font-size:1.05rem}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);
+  border-radius:16px;padding:16px 22px;min-width:132px}
+.stat .n{font-size:1.7rem;font-weight:800;background:linear-gradient(90deg,#fff,#b9c0d4);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .l{font-size:.78rem;color:rgba(255,255,255,.66);margin-top:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.backnav{max-width:960px;margin:22px auto 0;padding:0 20px}
+.backnav a{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;
+  font-size:.9rem;font-weight:600;transition:.15s}
+.backnav a:hover{color:var(--accent)}
+.section{margin:46px auto}
+.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.section-head h2{font-size:1.4rem;font-weight:800;letter-spacing:-.01em}
+.section-head .hint{font-size:.85rem;color:var(--muted)}
+.repo{position:relative;display:grid;grid-template-columns:56px 1fr;gap:18px;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px 20px 24px;margin-bottom:14px;
+  box-shadow:var(--shadow-sm);transition:transform .18s ease,border-color .18s,box-shadow .18s}
+.repo:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow-lg)}
+.repo::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:4px;border-radius:0 4px 4px 0;
+  background:var(--stripe,#cbd2dc)}
+.rank{width:56px;height:56px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:1.15rem;background:var(--bg-soft);color:var(--muted);border:1px solid var(--line)}
+.repo.top1 .rank{background:linear-gradient(145deg,#fff3d1,#ffe39a);color:#9a6b00;border-color:#f3d27a}
+.repo.top2 .rank{background:linear-gradient(145deg,#f2f5f9,#dde4ee);color:#5b6b7e;border-color:#cfd8e4}
+.repo.top3 .rank{background:linear-gradient(145deg,#fbe7d6,#f0c9a6);color:#92552a;border-color:#e6c09a}
+.r-main{min-width:0}
+.r-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.r-name{font-size:1.12rem;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.r-name:hover{color:var(--accent)}
+.r-name .owner{color:var(--muted);font-weight:500}
+.gain{margin-left:auto;font-size:.82rem;font-weight:700;color:#fff;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:5px 13px;border-radius:999px;
+  white-space:nowrap;box-shadow:var(--shadow-sm)}
+.r-desc{font-size:.92rem;color:var(--muted);line-height:1.6;margin-bottom:12px}
+.r-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+.lang{display:inline-flex;align-items:center;gap:7px}
+.lang .dot{width:11px;height:11px;border-radius:50%}
+.r-meta b{color:var(--ink);font-weight:700}
+.lang-list{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.lrow{display:flex;align-items:center;gap:12px}
+.lname{width:108px;flex-shrink:0;font-size:.88rem;color:var(--ink);font-weight:600;display:flex;align-items:center;gap:7px}
+.lname .dot{width:10px;height:10px;border-radius:50%}
+.ltrack{flex:1;height:9px;background:var(--bg-soft);border-radius:999px;overflow:hidden}
+.lfill{height:100%;border-radius:999px;background:var(--c,var(--accent))}
+.lcount{width:54px;text-align:right;font-size:.82rem;color:var(--muted);font-weight:600}
+.insights{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;
+  box-shadow:var(--shadow-sm)}
+.insights ul{list-style:none;display:grid;gap:12px;margin-top:6px}
+.insights li{position:relative;padding-left:26px;color:var(--muted);line-height:1.6}
+.insights li::before{content:"\25B9";position:absolute;left:0;top:0;color:var(--accent);font-weight:800}
+.insights li b{color:var(--ink)}
+.footer{margin-top:56px;border-top:1px solid var(--line);padding:30px 24px;text-align:center;
+  color:var(--muted);font-size:.85rem;line-height:1.8}
+.footer a{color:var(--accent);text-decoration:none}
+.footer a:hover{text-decoration:underline}
+.archive{max-width:1000px;margin:0 auto;padding:0 20px}
+.month{margin:46px auto 6px;font-size:1.15rem;font-weight:800;color:var(--ink);display:flex;align-items:center;gap:10px}
+.month::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-top:18px}
+.day{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;padding:18px 20px;text-decoration:none;color:inherit;transition:.18s;position:relative;overflow:hidden}
+.day:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow-lg)}
+.day .d-date{font-size:1.08rem;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.day .d-sub{font-size:.82rem;color:var(--muted)}
+.day .d-bar{margin-top:10px;height:6px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+.badge-new{position:absolute;top:13px;right:13px;font-size:.66rem;font-weight:700;color:#fff;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:3px 9px;border-radius:999px;
+  letter-spacing:.04em}
+@media(max-width:680px){
+  .hero h1{font-size:1.9rem}
+  .lang-list{grid-template-columns:1fr}
+  .repo{grid-template-columns:48px 1fr;gap:14px;padding:16px 16px 16px 20px}
+  .rank{width:48px;height:48px;font-size:1rem}
+  .gain{margin-left:0}
+}
+
+.pagenav{max-width:960px;margin:22px auto;padding:0 20px;display:flex;gap:10px;flex-wrap:wrap}
+.pagenav a,.pagenav span{display:inline-flex;align-items:center;gap:6px;text-decoration:none;
+  font-size:.86rem;font-weight:600;padding:8px 14px;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--muted);transition:.15s}
+.pagenav a:hover{color:var(--accent);border-color:var(--accent);transform:translateY(-1px)}
+.pagenav .pn-home{color:var(--accent);border-color:var(--accent)}
+.pagenav .pn-latest{color:var(--accent-2);border-color:var(--accent-2)}
+.pagenav .disabled{opacity:.4;pointer-events:none}
+@media(max-width:680px){.pagenav{gap:8px}.pagenav a,.pagenav span{padding:7px 11px;font-size:.8rem}}
+
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <button class="toggle" onclick="toggleTheme()" id="themeBtn">🌙 Dark</button>
+    <div class="hero-inner">
+      <span class="eyebrow">📈 GitHub Trending</span>
+      <h1>每日热门仓库简报</h1>
+      <p class="sub">2026年12月15日 · 共 13 个仓库登上 Trending · 今日新增 +10,033 Stars</p>
+      <div class="stats">
+        <div class="stat"><div class="n">13</div><div class="l">Trending 仓库</div></div>
+        <div class="stat"><div class="n">+10,033</div><div class="l">今日新增 Stars</div></div>
+        <div class="stat"><div class="n">8</div><div class="l">编程语言</div></div>
+      </div>
+    </div>
+  </header>
+<!--PAGENAV-START-->
+  <nav class="pagenav"><a class="pn-prev" href="github-trending-2026-12-14.html">← 上一个</a><a class="pn-home" href="index.html">🏠 主页</a><span class="disabled">⚡ 最新</span><span class="disabled">下一个 →</span></nav>
+  <!--PAGENAV-END-->
+
+  <div class="wrap section">
+    <div class="section-head"><h2>🔥 今日热门</h2><span class="hint">按今日新增 Star 排序</span></div>
+    <div class="repo top1" style="--stripe:#3178C6">
+      <div class="rank">#1</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/twobirdsfly/Hentai-Park" target="_blank"><span class="owner">twobirdsfly/</span>Hentai-Park</a>
+          <span class="gain">+3,377 ★ 今日</span>
+        </div>
+        <p class="r-desc">跨平台成人向内容聚合客户端，把图集、视频、音声、小说与游戏资源的检索、排行榜、阅读播放、订阅追更与离线下载整合到一处，支持聚合搜索与隐私保护；今日涨幅第一，累计 Star 15,550，是典型的低星高增项目。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span>★ <b>15,550</b></span>
+          <span>今日 <b>+3,377</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo top2" style="--stripe:#F7DF1E">
+      <div class="rank">#2</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/mksglu/context-mode" target="_blank"><span class="owner">mksglu/</span>context-mode</a>
+          <span class="gain">+1,527 ★ 今日</span>
+        </div>
+        <p class="r-desc">免费本地插件，把工具输出移出编码智能体的上下文窗口，通过沙箱与 SQLite FTS5 检索将上下文占用降低约 99%，兼容 11 个主流编码智能体且零遥测；今日涨幅第二，累计 Star 40,492，较 12-14 的 +1,059 继续加速。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#F7DF1E"></span>JavaScript</span>
+          <span>★ <b>40,492</b></span>
+          <span>今日 <b>+1,527</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo top3" style="--stripe:#3178C6">
+      <div class="rank">#3</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/heygen-com/hyperframes" target="_blank"><span class="owner">heygen-com/</span>hyperframes</a>
+          <span class="gain">+1,514 ★ 今日</span>
+        </div>
+        <p class="r-desc">HeyGen 开源的 AI 视频编辑器，可剪辑自有素材，也能借助 Claude Code、Codex 或免费 Studio 应用创作与二创视频，通过编写 HTML 渲染 MP4；今日涨幅第三，同时是 GitHub 原始榜单首位，累计 Star 104,793，是今日三座 10 万+ 之一。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span>★ <b>104,793</b></span>
+          <span>今日 <b>+1,514</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#00ADD8">
+      <div class="rank">#4</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/abhinavxd/libredesk" target="_blank"><span class="owner">abhinavxd/</span>libredesk</a>
+          <span class="gain">+768 ★ 今日</span>
+        </div>
+        <p class="r-desc">以单个二进制分发的开源自托管客服台，覆盖邮件、在线聊天与 WhatsApp 共享收件箱、知识库、自动化路由、SLA 与满意度统计，作为 Intercom、Zendesk 的轻量替代；今日涨幅第四，累计 Star 5,082。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#00ADD8"></span>Go</span>
+          <span>★ <b>5,082</b></span>
+          <span>今日 <b>+768</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3178C6">
+      <div class="rank">#5</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/KeygraphHQ/shannon" target="_blank"><span class="owner">KeygraphHQ/</span>shannon</a>
+          <span class="gain">+673 ★ 今日</span>
+        </div>
+        <p class="r-desc">面向 Web 应用与 API 的 AI 渗透测试工具，读取源代码识别攻击面并执行真实利用来验证漏洞，确保问题在进入生产前被发现；今日涨幅第五，累计 Star 54,173。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span>★ <b>54,173</b></span>
+          <span>今日 <b>+673</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3776AB">
+      <div class="rank">#6</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/NousResearch/hermes-agent" target="_blank"><span class="owner">NousResearch/</span>hermes-agent</a>
+          <span class="gain">+671 ★ 今日</span>
+        </div>
+        <p class="r-desc">Nous Research 推出的自我成长型智能体，提供终端运行、记忆与工具调用能力并配套活跃社区；今日涨幅第六，累计 Star 272,401，是今日累计星数最高的仓库。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>272,401</b></span>
+          <span>今日 <b>+671</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#CE422B">
+      <div class="rank">#7</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/AlexsJones/llmfit" target="_blank"><span class="owner">AlexsJones/</span>llmfit</a>
+          <span class="gain">+547 ★ 今日</span>
+        </div>
+        <p class="r-desc">Rust 编写的本地模型选型工具，收录数百个模型与供应商，一条命令即可判断哪些模型能在你的硬件上运行；今日涨幅第七，累计 Star 40,844。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#CE422B"></span>Rust</span>
+          <span>★ <b>40,844</b></span>
+          <span>今日 <b>+547</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3776AB">
+      <div class="rank">#8</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/Alishahryar1/free-claude-code" target="_blank"><span class="owner">Alishahryar1/</span>free-claude-code</a>
+          <span class="gain">+496 ★ 今日</span>
+        </div>
+        <p class="r-desc">多 harness 编码智能体的模型路由器，让 Claude Code、Codex、VSCode 等 12 种工具免费使用 13 亿+ token，支持终端、IDE、手机与浏览器会话，并明确遵循服务条款；今日涨幅第八，累计 Star 80,137。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>80,137</b></span>
+          <span>今日 <b>+496</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#A8B9CC">
+      <div class="rank">#9</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/Genymobile/scrcpy" target="_blank"><span class="owner">Genymobile/</span>scrcpy</a>
+          <span class="gain">+174 ★ 今日</span>
+        </div>
+        <p class="r-desc">Genymobile 开源的 Android 设备屏幕镜像与控制工具，通过 USB 或网络显示并操控手机，无需 root；今日涨幅第九，累计 Star 157,926，是今日第二座 10 万+ 仓库。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#A8B9CC"></span>C</span>
+          <span>★ <b>157,926</b></span>
+          <span>今日 <b>+174</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3776AB">
+      <div class="rank">#10</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/openai/skills" target="_blank"><span class="owner">openai/</span>skills</a>
+          <span class="gain">+95 ★ 今日</span>
+        </div>
+        <p class="r-desc">OpenAI 官方为 Codex 编码智能体维护的技能目录，提供可复用的技能定义与示例；今日涨幅第十，累计 Star 29,958。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>29,958</b></span>
+          <span>今日 <b>+95</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#CE422B">
+      <div class="rank">#11</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/horizon-rust/horizon" target="_blank"><span class="owner">horizon-rust/</span>horizon</a>
+          <span class="gain">+85 ★ 今日</span>
+        </div>
+        <p class="r-desc">用 Rust 重写的 Minecraft 26.3 版本实现；今日涨幅第十一，累计 Star 13,117。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#CE422B"></span>Rust</span>
+          <span>★ <b>13,117</b></span>
+          <span>今日 <b>+85</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#DA5B0B">
+      <div class="rank">#12</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/openai/openai-cookbook" target="_blank"><span class="owner">openai/</span>openai-cookbook</a>
+          <span class="gain">+61 ★ 今日</span>
+        </div>
+        <p class="r-desc">OpenAI 官方的 API 示例与指南仓库，涵盖 embeddings、微调、RAG 等常见任务的 Notebook 教程；今日涨幅第十二，累计 Star 78,206。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#DA5B0B"></span>Jupyter Notebook</span>
+          <span>★ <b>78,206</b></span>
+          <span>今日 <b>+61</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#00599C">
+      <div class="rank">#13</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/qbittorrent/qBittorrent" target="_blank"><span class="owner">qbittorrent/</span>qBittorrent</a>
+          <span class="gain">+45 ★ 今日</span>
+        </div>
+        <p class="r-desc">开源 BitTorrent 客户端，提供轻量、跨平台且无广告的种子下载体验；今日涨幅末位，仅 +45 Stars，累计 Star 42,663。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#00599C"></span>C++</span>
+          <span>★ <b>42,663</b></span>
+          <span>今日 <b>+45</b></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap section">
+    <div class="section-head"><h2>📊 编程语言分布</h2></div>
+    <div class="lang-list">
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span class="ltrack"><span class="lfill" style="--c:#3776AB;width:100%"></span></span>
+          <span class="lcount">3 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span class="ltrack"><span class="lfill" style="--c:#3178C6;width:100%"></span></span>
+          <span class="lcount">3 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#CE422B"></span>Rust</span>
+          <span class="ltrack"><span class="lfill" style="--c:#CE422B;width:66%"></span></span>
+          <span class="lcount">2 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#A8B9CC"></span>C</span>
+          <span class="ltrack"><span class="lfill" style="--c:#A8B9CC;width:33%"></span></span>
+          <span class="lcount">1 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#00599C"></span>C++</span>
+          <span class="ltrack"><span class="lfill" style="--c:#00599C;width:33%"></span></span>
+          <span class="lcount">1 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#00ADD8"></span>Go</span>
+          <span class="ltrack"><span class="lfill" style="--c:#00ADD8;width:33%"></span></span>
+          <span class="lcount">1 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#F7DF1E"></span>JavaScript</span>
+          <span class="ltrack"><span class="lfill" style="--c:#F7DF1E;width:33%"></span></span>
+          <span class="lcount">1 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#DA5B0B"></span>Jupyter Notebook</span>
+          <span class="ltrack"><span class="lfill" style="--c:#DA5B0B;width:33%"></span></span>
+          <span class="lcount">1 个</span>
+        </div>
+    </div>
+  </div>
+  <div class="wrap section">
+    <div class="insights">
+      <div class="section-head"><h2>💡 今日看点</h2></div>
+      <ul>
+<li><b>涨星冠军 Hentai-Park ≠ 原始榜单首位</b>：<b>Hentai-Park</b> 单日新增 <b>+3,377</b> Stars，占今日总增量约 <b>34%</b>，累计 Star 15,550；而 GitHub 原始榜单第一位是 heygen-com/hyperframes（今日 +1,514，重排第三）。本报告统一按新增 Star 重排，便于跨日横向比较。</li>
+<li><b>Python 以 3/13 席居首</b>：覆盖 hermes-agent、free-claude-code、skills；其余为 TypeScript（3）、Rust（2）、C（1）、C++（1）、Go（1）、JavaScript（1）、Jupyter Notebook（1），共 8 类。全部语言均在 v26 色表内，无缺色回退。</li>
+<li><b>头部三强贡献 64% 增量</b>：Hentai-Park（+3,377）、context-mode（+1,527）与 hyperframes（+1,514）合计 +6,418；13 个仓库中仅 <b>3 席单日破千</b>，长尾由 qBittorrent 仅 +45 收尾，头尾差距约 75 倍。</li>
+<li><b>热度回升约 52%，仓库数增至 13 席</b>：今日新增合计 <b>+10,033</b> Stars，较 12-14（+6,605 / 12 个仓库）升温。近期走势 12-09 +7,925 → 12-10 +6,331 → 12-11 +9,548 → 12-14 +6,605 → 今日 +10,033。13 条为完整 HTML（以 &lt;/html&gt; 结尾、13 个 Box-row）与 WebFetch 双向确认的真实条数，并非抓取截断。</li>
+<li><b>榜单换血：新面孔 7、延续 6、掉榜 6</b>：相对 12-14，新入榜的是 hyperframes、free-claude-code、scrcpy、openai/skills、horizon、openai-cookbook、qbittorrent；延续项目为 Hentai-Park、context-mode、libredesk、shannon、hermes-agent、llmfit；ponytail、security-audit-skill、worldmonitor、Kronos、blackbird、PraisonAI 今日退出。</li>
+<li><b>AI / Agent 相关 8/13（显式白名单 + 简介核验）</b>：context-mode、hyperframes、shannon、hermes-agent、llmfit、free-claude-code、skills、openai-cookbook。非 AI 的 5 个为 Hentai-Park（跨平台成人内容聚合客户端）、libredesk（自托管客服台（AI 仅为附属功能））、scrcpy（Android 设备投屏与控制）、horizon（Minecraft Rust 重写（游戏实现））、qBittorrent（BitTorrent 下载客户端）。七个新入榜项目中，hyperframes、openai/skills、openai-cookbook 为官方或大厂 AI 应用/示例，scrcpy、horizon、qBittorrent 为经典开源工具回归，free-claude-code 为遵循 ToS 的多 harness 模型路由器（非规避访问类，沿用先例）；Hentai-Park 为 18+ 内容聚合客户端，不属于规避访问类工具，按既定口径正常收录并以中性技术口径介绍。</li>
+<li><b>主题观察：编码智能体工具链 + 官方 AI 技能/示例集中回归</b>——<b>context-mode / openai/skills / free-claude-code</b> 分别从上文治理、Codex 技能目录与多模型路由切入编码智能体；<b>hyperframes / openai-cookbook</b> 代表官方 AI 应用与 API 示例；<b>shannon / llmfit</b> 覆盖 AI 渗透测试与本地模型选型；<b>scrcpy / qBittorrent / horizon</b> 则是投屏、下载与游戏重写等经典开源工具回归。值得注意的是，今日涨幅第一再度是非 AI 项目，延续 12-14「低星高增非 AI 项目登顶」的特征。</li>
+<li><b>里程碑观察</b>：今日有 <b>3 座 10 万+ 星仓库</b>：hyperframes（104,793）、hermes-agent（272,401）、scrcpy（157,926）；context-mode（40,492）、shannon（54,173）、llmfit（40,844）、free-claude-code（80,137）、openai-cookbook（78,206）、qBittorrent（42,663） 紧随其后，其中 context-mode 距 4 万仅 508 星。低星高增集中在 Hentai-Park（15,550 星单日 +3,377）与 libredesk（5,082 星 +768）。无 100 万+ 星项目。</li>
+<li><b>数据可信度说明</b>：原始页面 572,884 字节、完整闭合、13 个 Box-row，本地文件 mtime 12:31 CST（抓取于本轮运行开始后）；WebFetch 独立视图给出相同的 13 个仓库、相同展示顺序与相同涨幅序列，逐项求和同为 +10,033，两侧一致，仅累计星数存在数星缓存滞后，故累计 Star 以原始 HTML 为准。</li>
+      </ul>
+    </div>
+  </div>
+  <!--PAGENAV-START-->
+  <nav class="pagenav"><a class="pn-prev" href="github-trending-2026-12-14.html">← 上一个</a><a class="pn-home" href="index.html">🏠 主页</a><span class="disabled">⚡ 最新</span><span class="disabled">下一个 →</span></nav>
+  <!--PAGENAV-END-->
+<div class="footer">
+    🔗 数据来源 <a href="https://github.com/trending" target="_blank">GitHub Trending</a> · 自动生成于 2026年12月15日 CST<br>
+    由 <a href="https://github.com/lph12168x" target="_blank">@lph12168x</a> 维护 · <a href="index.html">日报列表</a>
+  </div>
+  <script>
+    (function(){var t=localStorage.getItem("gh-trending-theme");
+      if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");
+        document.getElementById("themeBtn").innerHTML="☀️ Light";}})();
+    function toggleTheme(){var d=document.documentElement.getAttribute("data-theme")==="dark";
+      if(d){document.documentElement.removeAttribute("data-theme");localStorage.setItem("gh-trending-theme","light");
+        document.getElementById("themeBtn").innerHTML="🌙 Dark";}
+      else{document.documentElement.setAttribute("data-theme","dark");localStorage.setItem("gh-trending-theme","dark");
+        document.getElementById("themeBtn").innerHTML="☀️ Light";}}
+  </script>
+
+</body>
+</html>
