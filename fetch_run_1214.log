@@ -1,0 +1,15 @@
+[fetch] ok via dns (rc=0, 561281 bytes, complete=True)
+curl rc=0, 561281 bytes, complete_document=True
+parsed 12 repos, today total +6,605
+1	mksglu/context-mode	JavaScript	39122	2785	1059	Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+2	DietrichGebert/ponytail	JavaScript	212032	12789	1316	Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+3	cloudflare/security-audit-skill	JavaScript	87061	6392	820	A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+4	twobirdsfly/Hentai-Park	TypeScript	11804	1522	1646	跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+5	koala73/worldmonitor	TypeScript	94198	14958	604	Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+6	KeygraphHQ/shannon	TypeScript	53434	6448	83	Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+7	AlexsJones/llmfit	Rust	40217	2774	202	Hundreds of models & providers. One command to find what runs on your hardware.
+8	NousResearch/hermes-agent	Python	271681	62448	576	The agent that grows with you
+9	shiyu-coder/Kronos	Python	49082	8204	67	Kronos: A Foundation Model for the Language of Financial Markets
+10	MervinPraison/PraisonAI	Python	10298	1909	31	Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+11	antoniaci/blackbird	Python	10893	1671	67	An OSINT tool to search for accounts by username and email in social networks.
+12	abhinavxd/libredesk	Go	4228	541	134	Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.

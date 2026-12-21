@@ -1,0 +1,105 @@
+.container {
+  padding: 24rpx 28rpx 48rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.head {
+  padding: 8rpx 8rpx 4rpx;
+}
+
+.head-title {
+  font-size: 38rpx;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.head-sub {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: var(--text-3);
+}
+
+.status {
+  padding: 120rpx 40rpx;
+  text-align: center;
+  color: var(--text-3);
+  font-size: 28rpx;
+}
+
+.status.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.retry {
+  color: var(--accent);
+}
+
+.repo {
+  padding: 28rpx 30rpx;
+}
+
+.repo-head {
+  display: flex;
+  align-items: baseline;
+  gap: 14rpx;
+}
+
+.rank {
+  font-size: 26rpx;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.repo-name {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.repo-desc {
+  margin-top: 14rpx;
+  font-size: 26rpx;
+  color: var(--text-2);
+}
+
+.repo-meta {
+  margin-top: 18rpx;
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+  font-size: 24rpx;
+  color: var(--text-3);
+}
+
+.lang {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.dot {
+  width: 20rpx;
+  height: 20rpx;
+  border-radius: 50%;
+}
+
+.meta-item.up {
+  color: var(--up);
+}
+
+.repo-actions {
+  margin-top: 16rpx;
+  padding-top: 16rpx;
+  border-top: 1rpx solid var(--divider);
+}
+
+.link {
+  font-size: 24rpx;
+  color: var(--accent);
+}

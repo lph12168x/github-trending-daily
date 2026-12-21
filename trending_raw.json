@@ -1,0 +1,58 @@
+[
+  {
+    "name": "cordiverse/cordis",
+    "url": "https://github.com/cordiverse/cordis",
+    "lang": "TypeScript",
+    "total": 4773,
+    "today": 720,
+    "desc": "Meta-Framework of Spatiotemporal Composability"
+  },
+  {
+    "name": "basecamp/omarchy",
+    "url": "https://github.com/basecamp/omarchy",
+    "lang": "Shell",
+    "total": 25413,
+    "today": 270,
+    "desc": "Beautiful, Modern &amp; Opinionated Linux"
+  },
+  {
+    "name": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "lang": "Python",
+    "total": 72614,
+    "today": 572,
+    "desc": "Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4, FLUX and more."
+  },
+  {
+    "name": "OpenCut-app/OpenCut",
+    "url": "https://github.com/OpenCut-app/OpenCut",
+    "lang": "TypeScript",
+    "total": 83918,
+    "today": 150,
+    "desc": "The open-source CapCut alternative"
+  },
+  {
+    "name": "public-apis/public-apis",
+    "url": "https://github.com/public-apis/public-apis",
+    "lang": "Python",
+    "total": 461811,
+    "today": 1588,
+    "desc": "A collective list of free APIs"
+  },
+  {
+    "name": "ToolJet/ToolJet",
+    "url": "https://github.com/ToolJet/ToolJet",
+    "lang": "JavaScript",
+    "total": 40057,
+    "today": 452,
+    "desc": "ToolJet is the open-source foundation of ToolJet AI - the enterprise app generation platform for building internal tools, dashboard, business applications, workflows and AI agents 🚀"
+  },
+  {
+    "name": "cactus-compute/needle",
+    "url": "https://github.com/cactus-compute/needle",
+    "lang": "Python",
+    "total": 6598,
+    "today": 443,
+    "desc": "14MB foundation model for tiny devices; phones, wearables, smart home, and robots."
+  }
+]

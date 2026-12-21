@@ -1,0 +1,34 @@
+<view class="container">
+  <view class="hero">
+    <view class="hero-title">GitHub Trending 每日简报</view>
+    <view class="hero-sub">每日精选热门仓库 · 按当日新增 Star 排序</view>
+  </view>
+
+  <view wx:if="{{loading}}" class="status">加载中…</view>
+
+  <view wx:elif="{{errorMsg}}" class="status error">
+    <text>{{errorMsg}}</text>
+    <button class="retry" size="mini" bindtap="fetchList">重试</button>
+  </view>
+
+  <view wx:elif="{{issues.length === 0}}" class="status">暂无数据，等今日简报生成后即可查看</view>
+
+  <view wx:else class="list">
+    <view
+      wx:for="{{issues}}"
+      wx:key="report_date"
+      class="card issue"
+      data-date="{{item.report_date}}"
+      bindtap="openDetail"
+    >
+      <view class="issue-head">
+        <text class="issue-date">{{item.dateCN}}</text>
+        <text class="issue-arrow">›</text>
+      </view>
+      <view class="issue-meta">
+        <text class="pill">{{item.repo_count}} 个仓库</text>
+        <text class="pill up">+{{item.totalText}} Stars</text>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,15 @@
+[fetch] ok via dns (rc=0, 560585 bytes, complete=True)
+curl rc=0, 560585 bytes, complete_document=True
+parsed 12 repos, today total +8,275
+1	Niko1221/Strata	C++	54523	6288	1170	Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+2	bitcoin/bitcoin	C++	91808	39745	276	Bitcoin Core integration/staging tree
+3	andrewyng/openworker	Python	21541	3169	427	
+4	jundot/omlx	Python	24817	2454	306	LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+5	jesdga95/basalt	C++	3548	657	304	Local inference engine optimized for NVIDIA Blackwell
+6	Infisical/infisical	TypeScript	32693	2825	702	Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+7	ChromeDevTools/chrome-devtools-mcp	TypeScript	61439	5121	405	Chrome DevTools for coding agents
+8	RinDig/icm-architect	Python	7550	674	2723	Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+9	unslothai/unsloth	Python	81764	7761	476	Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+10	thesysdev/openui	TypeScript	19570	1470	1056	The Open Standard for Generative UI
+11	ArnasDon/wacrm	TypeScript	3658	7505	357	Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+12	BitterSecurity/Decepticon	Python	7967	1602	73	Autonomous Hacking Agent for Red Team

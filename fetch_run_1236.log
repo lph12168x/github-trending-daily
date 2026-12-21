@@ -1,0 +1,13 @@
+[fetch] ok via --resolve 140.82.112.3 (rc=28, 530246 bytes, complete=False)
+curl rc=28, 530246 bytes, complete_document=False
+parsed 10 repos, today total +6,404
+1	mksglu/context-mode	JavaScript	39340	2792	1059	Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+2	DietrichGebert/ponytail	JavaScript	212264	12798	1316	Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+3	cloudflare/security-audit-skill	JavaScript	87180	6396	820	A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+4	twobirdsfly/Hentai-Park	TypeScript	12395	1586	1646	跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+5	koala73/worldmonitor	TypeScript	94325	14969	604	Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+6	KeygraphHQ/shannon	TypeScript	53545	6459	83	Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+7	AlexsJones/llmfit	Rust	40318	2780	202	Hundreds of models & providers. One command to find what runs on your hardware.
+8	NousResearch/hermes-agent	Python	271768	62454	576	The agent that grows with you
+9	shiyu-coder/Kronos	Python	49139	8208	67	Kronos: A Foundation Model for the Language of Financial Markets
+10	MervinPraison/PraisonAI	Python	10366	1910	31	Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.

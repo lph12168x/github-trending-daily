@@ -1,0 +1,83 @@
+.container {
+  padding: 24rpx 28rpx 48rpx;
+}
+
+.hero {
+  padding: 28rpx 8rpx 24rpx;
+}
+
+.hero-title {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.hero-sub {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: var(--text-3);
+}
+
+.status {
+  padding: 120rpx 40rpx;
+  text-align: center;
+  color: var(--text-3);
+  font-size: 28rpx;
+}
+
+.status.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.retry {
+  color: var(--accent);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.issue {
+  padding: 28rpx 30rpx;
+}
+
+.issue-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.issue-date {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.issue-arrow {
+  font-size: 40rpx;
+  color: var(--text-3);
+}
+
+.issue-meta {
+  margin-top: 16rpx;
+  display: flex;
+  gap: 16rpx;
+}
+
+.pill {
+  font-size: 22rpx;
+  padding: 4rpx 16rpx;
+  border-radius: 999rpx;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--accent);
+}
+
+.pill.up {
+  background: rgba(217, 58, 73, 0.1);
+  color: var(--up);
+}

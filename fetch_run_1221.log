@@ -1,0 +1,17 @@
+[fetch] ok via --resolve 140.82.114.3 (rc=0, 585710 bytes, complete=True)
+curl rc=0, 585710 bytes, complete_document=True
+parsed 14 repos, today total +6,955
+1	google/GNM	Python	4318	390	1240	An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+2	HiveForensics-AI/knolo-core	JavaScript	845	328	327	The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+3	Leonxlnx/cinetic	TypeScript	6957	457	1369	Cinematic launch films and motion design from code, directed by your coding agent.
+4	ag-ui-protocol/ag-ui	TypeScript	23369	2065	57	AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+5	1jehuang/jcode	Rust	23086	2729	180	High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+6	antirez/ds4	C	25063	2460	202	DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+7	sickn33/agentic-awesome-skills	Python	52814	7647	613	3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+8	google-research/harness2	Python	30972	3079	352	
+9	SnailSploit/Claude-Red	Python	12991	1842	188	claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
+10	fastrepl/anarlog	Rust	11823	942	533	Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+11	immich-app/immich	TypeScript	123006	7981	682	High performance self-hosted photo and video management solution.
+12	openhackai/OpenHack	TypeScript	3003	546	511	The #1 Open Source Pentest Harness
+13	ZigZagBoi1/V14.00-v14.23-Research	Assembly	951	177	42	Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.
+14	debpalash/VoiceStudio	Python	131569	14816	659	VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.

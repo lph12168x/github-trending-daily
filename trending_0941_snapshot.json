@@ -1,0 +1,98 @@
+[
+ {
+  "name": "mksglu/context-mode",
+  "lang": "JavaScript",
+  "stars": 39122,
+  "forks": 2785,
+  "today": 1059,
+  "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+ },
+ {
+  "name": "DietrichGebert/ponytail",
+  "lang": "JavaScript",
+  "stars": 212032,
+  "forks": 12789,
+  "today": 1316,
+  "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+ },
+ {
+  "name": "cloudflare/security-audit-skill",
+  "lang": "JavaScript",
+  "stars": 87061,
+  "forks": 6392,
+  "today": 820,
+  "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+ },
+ {
+  "name": "twobirdsfly/Hentai-Park",
+  "lang": "TypeScript",
+  "stars": 11804,
+  "forks": 1522,
+  "today": 1646,
+  "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+ },
+ {
+  "name": "koala73/worldmonitor",
+  "lang": "TypeScript",
+  "stars": 94198,
+  "forks": 14958,
+  "today": 604,
+  "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+ },
+ {
+  "name": "KeygraphHQ/shannon",
+  "lang": "TypeScript",
+  "stars": 53434,
+  "forks": 6448,
+  "today": 83,
+  "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+ },
+ {
+  "name": "AlexsJones/llmfit",
+  "lang": "Rust",
+  "stars": 40217,
+  "forks": 2774,
+  "today": 202,
+  "desc": "Hundreds of models & providers. One command to find what runs on your hardware."
+ },
+ {
+  "name": "NousResearch/hermes-agent",
+  "lang": "Python",
+  "stars": 271681,
+  "forks": 62448,
+  "today": 576,
+  "desc": "The agent that grows with you"
+ },
+ {
+  "name": "shiyu-coder/Kronos",
+  "lang": "Python",
+  "stars": 49082,
+  "forks": 8204,
+  "today": 67,
+  "desc": "Kronos: A Foundation Model for the Language of Financial Markets"
+ },
+ {
+  "name": "MervinPraison/PraisonAI",
+  "lang": "Python",
+  "stars": 10298,
+  "forks": 1909,
+  "today": 31,
+  "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+ },
+ {
+  "name": "antoniaci/blackbird",
+  "lang": "Python",
+  "stars": 10893,
+  "forks": 1671,
+  "today": 67,
+  "desc": "An OSINT tool to search for accounts by username and email in social networks."
+ },
+ {
+  "name": "abhinavxd/libredesk",
+  "lang": "Go",
+  "stars": 4228,
+  "forks": 541,
+  "today": 134,
+  "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+ }
+]

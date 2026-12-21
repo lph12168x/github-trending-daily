@@ -1,0 +1,14 @@
+[fetch] ok via dns (rc=0, 550009 bytes, complete=True)
+curl rc=0, 550009 bytes, complete_document=True
+parsed 11 repos, today total +12,732
+1	BitterSecurity/Decepticon	Python	16451	2921	1685	Autonomous Hacking Agent for Red Team
+2	heygen-com/hyperframes	TypeScript	107084	10103	3193	Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+3	NousResearch/hermes-agent	Python	273120	62584	672	The agent that grows with you
+4	horizon-rust/horizon	Rust	14136	2562	1216	Minecraft 26.3 rewritten in Rust.
+5	twobirdsfly/Hentai-Park	TypeScript	17638	2053	2654	跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+6	obra/superpowers	Shell	338650	30212	588	An agentic skills framework & software development methodology that works.
+7	mksglu/context-mode	JavaScript	41325	2731	968	Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+8	shiyu-coder/Kronos	Python	49508	8284	76	Kronos: A Foundation Model for the Language of Financial Markets
+9	mattpocock/skills	Shell	348505	29602	953	Skills for Real Engineers. Straight from my .agents directory.
+10	danieldaeschle/rusty-teams	Rust	1976	221	621	A fast, native Microsoft Teams chat client.
+11	openai/plugins	JavaScript	9309	1197	106	OpenAI Plugins

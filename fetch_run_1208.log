@@ -1,0 +1,19 @@
+[fetch] ok via dns (rc=0, 608910 bytes, complete=True)
+curl rc=0, 608910 bytes, complete_document=True
+parsed 16 repos, today total +13,164
+1	RinDig/icm-architect	Python	9144	864	1293	Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+2	Niko1221/Strata	C++	56591	6566	2852	Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+3	bitcoin/bitcoin	C++	92119	39877	573	Bitcoin Core integration/staging tree
+4	thesysdev/openui	TypeScript	20849	1638	1306	The Open Standard for Generative UI
+5	Infisical/infisical	TypeScript	33160	2936	582	Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+6	jesdga95/basalt	C++	4158	811	523	Local inference engine optimized for NVIDIA Blackwell
+7	magnitudedev/magnitude	Rust	12042	989	1026	Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+8	unslothai/unsloth	Python	82204	7898	483	Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+9	jundot/omlx	Python	25057	2570	305	LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+10	lukasz-madon/awesome-remote-job		54583	5301	1780	A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
+11	flectar/mail	Rust	3196	285	270	Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+12	jackwener/OpenCLI	JavaScript	32344	3233	124	Make Any Website into CLI & Use your logged-in browser by AI agent.
+13	ChromeDevTools/chrome-devtools-mcp	TypeScript	61855	5222	432	Chrome DevTools for coding agents
+14	avelino/awesome-go	Go	198279	13898	219	A curated list of awesome Go frameworks, libraries and software
+15	tt-a1i/archify	JavaScript	105713	7304	712	Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+16	BitterSecurity/Decepticon	Python	8680	1760	684	Autonomous Hacking Agent for Red Team

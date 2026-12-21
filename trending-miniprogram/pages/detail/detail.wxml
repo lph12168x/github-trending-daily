@@ -1,0 +1,38 @@
+<view class="container">
+  <view wx:if="{{loading}}" class="status">加载中…</view>
+
+  <view wx:elif="{{errorMsg}}" class="status error">
+    <text>{{errorMsg}}</text>
+    <button class="retry" size="mini" bindtap="fetchReport">重试</button>
+  </view>
+
+  <block wx:else>
+    <view class="head">
+      <view class="head-title">{{dateCN}}</view>
+      <view class="head-sub">{{repoCount}} 个热门仓库 · 今日新增 {{totalText}} Stars</view>
+    </view>
+
+    <view
+      wx:for="{{repos}}"
+      wx:key="name"
+      class="card repo"
+    >
+      <view class="repo-head">
+        <text class="rank">#{{item.rank}}</text>
+        <text class="repo-name">{{item.name}}</text>
+      </view>
+      <view class="repo-desc">{{item.desc}}</view>
+      <view class="repo-meta">
+        <view wx:if="{{item.lang}}" class="lang">
+          <view class="dot" style="background: {{item.color}};"></view>
+          <text>{{item.lang}}</text>
+        </view>
+        <text class="meta-item">★ {{item.totalText}}</text>
+        <text class="meta-item up">今日 +{{item.todayText}}</text>
+      </view>
+      <view class="repo-actions">
+        <text class="link" data-url="{{item.url}}" bindtap="copyLink">复制 GitHub 链接</text>
+      </view>
+    </view>
+  </block>
+</view>

@@ -1,0 +1,19 @@
+[fetch] ok via --resolve 140.82.112.3 (rc=0, 599031 bytes, complete=True)
+curl rc=0, 599031 bytes, complete_document=True
+parsed 16 repos, today total +9,603
+1	elementalsouls/Claude-BugHunter	Python	34636	3380	1422	A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+2	obra/superpowers	Shell	332366	29740	904	An agentic skills framework & software development methodology that works.
+3	HKUDS/CLI-Anything	Python	70662	6622	585	"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+4	jingyaogong/minimind	Python	75377	9983	513	🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+5	cursor/plugins	TypeScript	21425	2535	290	Cursor plugin specification and official plugins
+6	firecrawl/firecrawl	TypeScript	216398	11543	966	Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+7	nginx/nginx	C	34376	8695	119	The official NGINX Open Source repository.
+8	openvinotoolkit/openvino	C++	13767	4052	126	OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+9	cathrynlavery/diagram-design	HTML	78688	5473	759	Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+10	mvanhorn/last30days-skill	Python	80334	7401	689	The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+11	google-labs-code/stitch-skills	TypeScript	16211	1848	490	A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+12	mjmirza/app-store-compliance	Shell	11019	893	402	Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+13	Tracer-Cloud/opensre	Python	18080	2425	365	The open-source agent for CI/CD reliability.
+14	toeverything/AFFiNE	TypeScript	82211	6172	446	There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
+15	XiaoYouChR/Ghost-Downloader-3	Python	24397	1719	833	The only downloader you need. 下载器的集大成者。
+16	zhouxiaoka/autoclip	Python	21703	2995	694	AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。

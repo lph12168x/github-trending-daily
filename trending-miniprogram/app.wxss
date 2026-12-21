@@ -1,0 +1,41 @@
+/* 全局主题变量：亮 / 暗跟随系统 */
+page {
+  --bg: #F6F7FB;
+  --card-bg: #FFFFFF;
+  --card-border: rgba(15, 23, 42, 0.06);
+  --text: #1F2328;
+  --text-2: #57606A;
+  --text-3: #8B949E;
+  --accent: #2563EB;
+  --accent-2: #7C3AED;
+  --up: #D93A49;
+  --star: #E3B341;
+  --divider: rgba(15, 23, 42, 0.08);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+@media (prefers-color-scheme: dark) {
+  page {
+    --bg: #16181D;
+    --card-bg: #1F2229;
+    --card-border: rgba(255, 255, 255, 0.08);
+    --text: #E6EDF3;
+    --text-2: #9BA3AD;
+    --text-3: #6E7681;
+    --accent: #60A5FA;
+    --accent-2: #A78BFA;
+    --up: #F85149;
+    --star: #E3B341;
+    --divider: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1rpx solid var(--card-border);
+  border-radius: 20rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.04);
+}

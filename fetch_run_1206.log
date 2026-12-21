@@ -1,0 +1,17 @@
+[fetch] ok via dns (rc=0, 584733 bytes, complete=True)
+curl rc=0, 584733 bytes, complete_document=True
+parsed 14 repos, today total +6,931
+1	Infisical/infisical	TypeScript	32064	2728	499	Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+2	jundot/omlx	Python	24527	2359	81	LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+3	unslothai/unsloth	Python	81290	7680	181	Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+4	mattpocock/skills	Shell	340614	28905	1125	Skills for Real Engineers. Straight from my .agents directory.
+5	bitcoin/bitcoin	C++	91340	39665	307	Bitcoin Core integration/staging tree
+6	Niko1221/Strata	C++	52160	6045	804	Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+7	ggml-org/llama.cpp	C++	137696	26684	173	LLM inference in C/C++
+8	cursor/plugins	TypeScript	21942	2763	274	Cursor plugin specification and official plugins
+9	thesysdev/openui	TypeScript	18381	1346	964	The Open Standard for Generative UI
+10	Alishahryar1/free-claude-code	Python	77409	12101	397	Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+11	figma/mcp-server-guide	Python	2426	308	14	A guide on how to use the Figma MCP server
+12	ChromeDevTools/chrome-devtools-mcp	TypeScript	61050	5048	345	Chrome DevTools for coding agents
+13	VoltAgent/awesome-design-md		134998	14841	1600	A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+14	ArnasDon/wacrm	TypeScript	3305	7363	167	Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
