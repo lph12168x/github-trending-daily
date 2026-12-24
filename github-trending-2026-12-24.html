@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Trending 2026年12月24日 · 每日简报</title>
+  <style>
+:root{
+  --bg:#f6f7f9; --bg-soft:#eceff3; --card:#ffffff; --ink:#0b0f17; --muted:#5a6472;
+  --line:#e5e8ee; --accent:#6d5efc; --accent-2:#13c2a3;
+  --gold:#f6b73c; --silver:#9aa7b8; --bronze:#cd8a5c;
+  --shadow-sm:0 1px 2px rgba(16,24,40,.05); --shadow:0 6px 24px rgba(16,24,40,.08);
+  --shadow-lg:0 16px 40px rgba(16,24,40,.12); --radius:18px;
+}
+[data-theme="dark"]{
+  --bg:#080b10; --bg-soft:#0e131b; --card:#10151e; --ink:#e8edf4; --muted:#8a96a8;
+  --line:#1c2531; --accent:#8b7bff; --accent-2:#22d3b0;
+  --gold:#ffcc5c; --silver:#aab6c6; --bronze:#d99a6c;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.3); --shadow:0 8px 28px rgba(0,0,0,.4);
+  --shadow-lg:0 18px 44px rgba(0,0,0,.5); --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC',Helvetica,Arial,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;
+  transition:background .3s,color .3s;min-height:100vh}
+a{color:inherit}
+.toggle{position:absolute;top:20px;right:22px;z-index:3;display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;padding:8px 14px;
+  border-radius:999px;cursor:pointer;font-size:.85rem;font-weight:600;transition:.2s}
+.toggle:hover{background:rgba(255,255,255,.18)}
+.hero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:74px 24px 60px;
+  background:
+    radial-gradient(900px 420px at 12% -30%, rgba(109,94,252,.35), transparent 60%),
+    radial-gradient(820px 420px at 92% -10%, rgba(19,194,163,.28), transparent 55%),
+    linear-gradient(135deg,#0a0e16 0%,#0f1420 55%,#0a0e16 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:46px 46px;
+  -webkit-mask-image:radial-gradient(720px 380px at 50% 0%,#000,transparent 75%);
+          mask-image:radial-gradient(720px 380px at 50% 0%,#000,transparent 75%)}
+.hero-inner{position:relative;z-index:1;max-width:920px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.14em;
+  text-transform:uppercase;color:rgba(255,255,255,.72);background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.16);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:2.6rem;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;
+  background:linear-gradient(180deg,#fff,#cdd3e0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{color:rgba(255,255,255,.74);font-size:1.05rem}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);
+  border-radius:16px;padding:16px 22px;min-width:132px}
+.stat .n{font-size:1.7rem;font-weight:800;background:linear-gradient(90deg,#fff,#b9c0d4);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .l{font-size:.78rem;color:rgba(255,255,255,.66);margin-top:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.backnav{max-width:960px;margin:22px auto 0;padding:0 20px}
+.backnav a{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;
+  font-size:.9rem;font-weight:600;transition:.15s}
+.backnav a:hover{color:var(--accent)}
+.section{margin:46px auto}
+.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.section-head h2{font-size:1.4rem;font-weight:800;letter-spacing:-.01em}
+.section-head .hint{font-size:.85rem;color:var(--muted)}
+.repo{position:relative;display:grid;grid-template-columns:56px 1fr;gap:18px;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px 20px 24px;margin-bottom:14px;
+  box-shadow:var(--shadow-sm);transition:transform .18s ease,border-color .18s,box-shadow .18s}
+.repo:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow-lg)}
+.repo::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:4px;border-radius:0 4px 4px 0;
+  background:var(--stripe,#cbd2dc)}
+.rank{width:56px;height:56px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:1.15rem;background:var(--bg-soft);color:var(--muted);border:1px solid var(--line)}
+.repo.top1 .rank{background:linear-gradient(145deg,#fff3d1,#ffe39a);color:#9a6b00;border-color:#f3d27a}
+.repo.top2 .rank{background:linear-gradient(145deg,#f2f5f9,#dde4ee);color:#5b6b7e;border-color:#cfd8e4}
+.repo.top3 .rank{background:linear-gradient(145deg,#fbe7d6,#f0c9a6);color:#92552a;border-color:#e6c09a}
+.r-main{min-width:0}
+.r-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.r-name{font-size:1.12rem;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.r-name:hover{color:var(--accent)}
+.r-name .owner{color:var(--muted);font-weight:500}
+.gain{margin-left:auto;font-size:.82rem;font-weight:700;color:#fff;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:5px 13px;border-radius:999px;
+  white-space:nowrap;box-shadow:var(--shadow-sm)}
+.r-desc{font-size:.92rem;color:var(--muted);line-height:1.6;margin-bottom:12px}
+.r-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+.lang{display:inline-flex;align-items:center;gap:7px}
+.lang .dot{width:11px;height:11px;border-radius:50%}
+.r-meta b{color:var(--ink);font-weight:700}
+.lang-list{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.lrow{display:flex;align-items:center;gap:12px}
+.lname{width:108px;flex-shrink:0;font-size:.88rem;color:var(--ink);font-weight:600;display:flex;align-items:center;gap:7px}
+.lname .dot{width:10px;height:10px;border-radius:50%}
+.ltrack{flex:1;height:9px;background:var(--bg-soft);border-radius:999px;overflow:hidden}
+.lfill{height:100%;border-radius:999px;background:var(--c,var(--accent))}
+.lcount{width:54px;text-align:right;font-size:.82rem;color:var(--muted);font-weight:600}
+.insights{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;
+  box-shadow:var(--shadow-sm)}
+.insights ul{list-style:none;display:grid;gap:12px;margin-top:6px}
+.insights li{position:relative;padding-left:26px;color:var(--muted);line-height:1.6}
+.insights li::before{content:"\25B9";position:absolute;left:0;top:0;color:var(--accent);font-weight:800}
+.insights li b{color:var(--ink)}
+.footer{margin-top:56px;border-top:1px solid var(--line);padding:30px 24px;text-align:center;
+  color:var(--muted);font-size:.85rem;line-height:1.8}
+.footer a{color:var(--accent);text-decoration:none}
+.footer a:hover{text-decoration:underline}
+.archive{max-width:1000px;margin:0 auto;padding:0 20px}
+.month{margin:46px auto 6px;font-size:1.15rem;font-weight:800;color:var(--ink);display:flex;align-items:center;gap:10px}
+.month::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-top:18px}
+.day{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;padding:18px 20px;text-decoration:none;color:inherit;transition:.18s;position:relative;overflow:hidden}
+.day:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow-lg)}
+.day .d-date{font-size:1.08rem;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.day .d-sub{font-size:.82rem;color:var(--muted)}
+.day .d-bar{margin-top:10px;height:6px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+.badge-new{position:absolute;top:13px;right:13px;font-size:.66rem;font-weight:700;color:#fff;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:3px 9px;border-radius:999px;
+  letter-spacing:.04em}
+@media(max-width:680px){
+  .hero h1{font-size:1.9rem}
+  .lang-list{grid-template-columns:1fr}
+  .repo{grid-template-columns:48px 1fr;gap:14px;padding:16px 16px 16px 20px}
+  .rank{width:48px;height:48px;font-size:1rem}
+  .gain{margin-left:0}
+}
+
+.pagenav{max-width:960px;margin:22px auto;padding:0 20px;display:flex;gap:10px;flex-wrap:wrap}
+.pagenav a,.pagenav span{display:inline-flex;align-items:center;gap:6px;text-decoration:none;
+  font-size:.86rem;font-weight:600;padding:8px 14px;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--muted);transition:.15s}
+.pagenav a:hover{color:var(--accent);border-color:var(--accent);transform:translateY(-1px)}
+.pagenav .pn-home{color:var(--accent);border-color:var(--accent)}
+.pagenav .pn-latest{color:var(--accent-2);border-color:var(--accent-2)}
+.pagenav .disabled{opacity:.4;pointer-events:none}
+@media(max-width:680px){.pagenav{gap:8px}.pagenav a,.pagenav span{padding:7px 11px;font-size:.8rem}}
+
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <button class="toggle" onclick="toggleTheme()" id="themeBtn">🌙 Dark</button>
+    <div class="hero-inner">
+      <span class="eyebrow">📈 GitHub Trending</span>
+      <h1>每日热门仓库简报</h1>
+      <p class="sub">2026年12月24日 · 共 23 个仓库登上 Trending · 今日新增 +7,233 Stars</p>
+      <div class="stats">
+        <div class="stat"><div class="n">23</div><div class="l">Trending 仓库</div></div>
+        <div class="stat"><div class="n">+7,233</div><div class="l">今日新增 Stars</div></div>
+        <div class="stat"><div class="n">7</div><div class="l">编程语言</div></div>
+      </div>
+    </div>
+  </header>
+<!--PAGENAV-START-->
+  <nav class="pagenav"><a class="pn-prev" href="github-trending-2026-12-23.html">← 上一个</a><a class="pn-home" href="index.html">🏠 主页</a><span class="disabled">⚡ 最新</span><span class="disabled">下一个 →</span></nav>
+  <!--PAGENAV-END-->
+
+  <div class="wrap section">
+    <div class="section-head"><h2>🔥 今日热门</h2><span class="hint">按今日新增 Star 排序</span></div>
+    <div class="repo top1" style="--stripe:#3776AB">
+      <div class="rank">#1</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/NVIDIA/NOCA" target="_blank"><span class="owner">NVIDIA/</span>NOCA</a>
+          <span class="gain">+2,957 ★ 今日</span>
+        </div>
+        <p class="r-desc">NVIDIA 开源计算机使用智能体（NOCA）与 CLI，可在隔离目标机器上执行桌面、浏览器与终端工作流；今日涨幅第一并连续第二日登顶。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>11,349</b></span>
+          <span>今日 <b>+2,957</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo top2" style="--stripe:#3776AB">
+      <div class="rank">#2</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank"><span class="owner">nextlevelbuilder/</span>ui-ux-pro-max-skill</a>
+          <span class="gain">+1,249 ★ 今日</span>
+        </div>
+        <p class="r-desc">面向专业 UI/UX 设计的 AI 技能，为跨平台应用提供设计规范、组件选型与界面生成能力，把设计智能接入编码智能体工作流；今日涨幅第二。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>168,759</b></span>
+          <span>今日 <b>+1,249</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo top3" style="--stripe:#3776AB">
+      <div class="rank">#3</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/kalil0321/reverse-api-engineer" target="_blank"><span class="owner">kalil0321/</span>reverse-api-engineer</a>
+          <span class="gain">+851 ★ 今日</span>
+        </div>
+        <p class="r-desc">将网站反向工程为带类型定义的 API 客户端，可由智能体自动浏览并提取站点实际调用的端点，适配 Claude Code、Codex、Cursor 与 OpenCode。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>8,834</b></span>
+          <span>今日 <b>+851</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#CE422B">
+      <div class="rank">#4</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/ruvnet/RuView" target="_blank"><span class="owner">ruvnet/</span>RuView</a>
+          <span class="gain">+649 ★ 今日</span>
+        </div>
+        <p class="r-desc">基于普通 WiFi 信号与预训练 WiFi DensePose 模型的空间感知系统，无需任何视频画面即可实现实时姿态估计、呼吸与心率监测及人员存在检测。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#CE422B"></span>Rust</span>
+          <span>★ <b>110,149</b></span>
+          <span>今日 <b>+649</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3178C6">
+      <div class="rank">#5</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/earendil-works/pi" target="_blank"><span class="owner">earendil-works/</span>pi</a>
+          <span class="gain">+526 ★ 今日</span>
+        </div>
+        <p class="r-desc">AI 智能体工具包，统一 LLM API、智能体循环、终端界面与编码智能体 CLI，提供可组合的模型接入和交互运行时。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span>★ <b>129,049</b></span>
+          <span>今日 <b>+526</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#00ADD8">
+      <div class="rank">#6</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/alibaba/open-code-review" target="_blank"><span class="owner">alibaba/</span>open-code-review</a>
+          <span class="gain">+414 ★ 今日</span>
+        </div>
+        <p class="r-desc">阿里巴巴开源的混合架构代码审查工具，将确定性流水线与 LLM 智能体结合，提供精确行级评论与多语言规则集（空指针、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic 接口。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#00ADD8"></span>Go</span>
+          <span>★ <b>60,468</b></span>
+          <span>今日 <b>+414</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#F7DF1E">
+      <div class="rank">#7</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/mrdoob/three.js" target="_blank"><span class="owner">mrdoob/</span>three.js</a>
+          <span class="gain">+150 ★ 今日</span>
+        </div>
+        <p class="r-desc">广泛使用的 JavaScript 3D 图形库，提供 WebGL/WebGPU 渲染、场景图与丰富材质系统，是 Web 三维可视化与交互的基础设施；图形方向值得关注。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#F7DF1E"></span>JavaScript</span>
+          <span>★ <b>122,370</b></span>
+          <span>今日 <b>+150</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3178C6">
+      <div class="rank">#8</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/n8n-io/n8n" target="_blank"><span class="owner">n8n-io/</span>n8n</a>
+          <span class="gain">+139 ★ 今日</span>
+        </div>
+        <p class="r-desc">公平代码工作流自动化平台，内置原生 AI 能力，结合可视化编排与自定义代码，支持自托管或云端部署并提供 400+ 集成；本体为工作流平台。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span>★ <b>215,205</b></span>
+          <span>今日 <b>+139</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3776AB">
+      <div class="rank">#9</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/vllm-project/vllm" target="_blank"><span class="owner">vllm-project/</span>vllm</a>
+          <span class="gain">+55 ★ 今日</span>
+        </div>
+        <p class="r-desc">高吞吐、显存高效的大语言模型推理与服务引擎，是 LLM 生产部署的核心基础设施之一。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>99,454</b></span>
+          <span>今日 <b>+55</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#00ADD8">
+      <div class="rank">#10</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/golang/go" target="_blank"><span class="owner">golang/</span>go</a>
+          <span class="gain">+45 ★ 今日</span>
+        </div>
+        <p class="r-desc">Go 编程语言官方仓库，以简洁语法、原生并发与高效编译著称，是云原生与基础设施领域的主力语言。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#00ADD8"></span>Go</span>
+          <span>★ <b>138,435</b></span>
+          <span>今日 <b>+45</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3178C6">
+      <div class="rank">#11</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/appwrite/appwrite" target="_blank"><span class="owner">appwrite/</span>appwrite</a>
+          <span class="gain">+34 ★ 今日</span>
+        </div>
+        <p class="r-desc">面向开发者与智能体的开源后端云平台，集成认证、数据库、存储、函数、消息、实时与托管，内置 MCP 让编码智能体直接操作项目；本体为后端基础设施。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span>★ <b>59,263</b></span>
+          <span>今日 <b>+34</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3776AB">
+      <div class="rank">#12</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/pydantic/pydantic" target="_blank"><span class="owner">pydantic/</span>pydantic</a>
+          <span class="gain">+34 ★ 今日</span>
+        </div>
+        <p class="r-desc">基于 Python 类型注解的数据校验库，广泛用于 API 模式定义与配置解析，是 Python 生态的基础组件。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>30,241</b></span>
+          <span>今日 <b>+34</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#F7DF1E">
+      <div class="rank">#13</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/sveltejs/svelte" target="_blank"><span class="owner">sveltejs/</span>svelte</a>
+          <span class="gain">+24 ★ 今日</span>
+        </div>
+        <p class="r-desc">编译型前端框架，在构建期将组件编译为精简原生 DOM 代码，以轻量与高性能著称。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#F7DF1E"></span>JavaScript</span>
+          <span>★ <b>90,261</b></span>
+          <span>今日 <b>+24</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#ED8B00">
+      <div class="rank">#14</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/keycloak/keycloak" target="_blank"><span class="owner">keycloak/</span>keycloak</a>
+          <span class="gain">+23 ★ 今日</span>
+        </div>
+        <p class="r-desc">开源身份与访问管理（IAM）服务，提供单点登录、OAuth 2.0 / OIDC 与细粒度权限控制。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#ED8B00"></span>Java</span>
+          <span>★ <b>38,642</b></span>
+          <span>今日 <b>+23</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#00599C">
+      <div class="rank">#15</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/electron/electron" target="_blank"><span class="owner">electron/</span>electron</a>
+          <span class="gain">+17 ★ 今日</span>
+        </div>
+        <p class="r-desc">使用 JavaScript、HTML 与 CSS 构建跨平台桌面应用的框架，底层整合 Chromium 与 Node.js。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#00599C"></span>C++</span>
+          <span>★ <b>124,552</b></span>
+          <span>今日 <b>+17</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#ED8B00">
+      <div class="rank">#16</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/apache/kafka" target="_blank"><span class="owner">apache/</span>kafka</a>
+          <span class="gain">+17 ★ 今日</span>
+        </div>
+        <p class="r-desc">Apache 分布式事件流平台，高吞吐、可持久化地连接实时数据管道与流式应用。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#ED8B00"></span>Java</span>
+          <span>★ <b>34,480</b></span>
+          <span>今日 <b>+17</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#00ADD8">
+      <div class="rank">#17</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/gohugoio/hugo" target="_blank"><span class="owner">gohugoio/</span>hugo</a>
+          <span class="gain">+14 ★ 今日</span>
+        </div>
+        <p class="r-desc">以 Go 编写的静态网站生成器，以极速构建著称，适合文档、博客与内容站点。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#00ADD8"></span>Go</span>
+          <span>★ <b>90,933</b></span>
+          <span>今日 <b>+14</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3776AB">
+      <div class="rank">#18</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/mlflow/mlflow" target="_blank"><span class="owner">mlflow/</span>mlflow</a>
+          <span class="gain">+14 ★ 今日</span>
+        </div>
+        <p class="r-desc">开源 AI 工程平台，面向智能体、大模型与机器学习模型提供调试、评估、监控与提示词优化，覆盖生产级 AI 应用全生命周期；同时位居 GitHub 原始榜单首位。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>29,638</b></span>
+          <span>今日 <b>+14</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#00599C">
+      <div class="rank">#19</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/mongodb/mongo" target="_blank"><span class="owner">mongodb/</span>mongo</a>
+          <span class="gain">+7 ★ 今日</span>
+        </div>
+        <p class="r-desc">MongoDB 数据库服务端源码，面向文档型数据模型的通用 NoSQL 数据库。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#00599C"></span>C++</span>
+          <span>★ <b>28,804</b></span>
+          <span>今日 <b>+7</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#00599C">
+      <div class="rank">#20</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/dmlc/xgboost" target="_blank"><span class="owner">dmlc/</span>xgboost</a>
+          <span class="gain">+5 ★ 今日</span>
+        </div>
+        <p class="r-desc">可扩展、可移植的分布式梯度提升（GBDT/GBRT/GBM）库，支持 Python、R、Java、Scala、C 等语言及 Hadoop、Spark、Dask 等计算框架；经典机器学习基础设施。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#00599C"></span>C++</span>
+          <span>★ <b>29,192</b></span>
+          <span>今日 <b>+5</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#00ADD8">
+      <div class="rank">#21</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/evanw/esbuild" target="_blank"><span class="owner">evanw/</span>esbuild</a>
+          <span class="gain">+4 ★ 今日</span>
+        </div>
+        <p class="r-desc">极速 Web 打包与压缩工具，以 Go 实现，强调毫秒级构建速度。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#00ADD8"></span>Go</span>
+          <span>★ <b>40,346</b></span>
+          <span>今日 <b>+4</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#F7DF1E">
+      <div class="rank">#22</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/eslint/eslint" target="_blank"><span class="owner">eslint/</span>eslint</a>
+          <span class="gain">+4 ★ 今日</span>
+        </div>
+        <p class="r-desc">JavaScript / TypeScript 静态检查与自动修复工具，用于维护代码质量与团队规范。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#F7DF1E"></span>JavaScript</span>
+          <span>★ <b>27,789</b></span>
+          <span>今日 <b>+4</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3178C6">
+      <div class="rank">#23</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/solidjs/solid" target="_blank"><span class="owner">solidjs/</span>solid</a>
+          <span class="gain">+1 ★ 今日</span>
+        </div>
+        <p class="r-desc">声明式、高效且灵活的 JavaScript UI 库，采用细粒度响应式更新；今日仅 +1 Star，为榜单尾仓。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span>★ <b>37,220</b></span>
+          <span>今日 <b>+1</b></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap section">
+    <div class="section-head"><h2>📊 编程语言分布</h2></div>
+    <div class="lang-list">
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span class="ltrack"><span class="lfill" style="--c:#3776AB;width:100%"></span></span>
+          <span class="lcount">6 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#00ADD8"></span>Go</span>
+          <span class="ltrack"><span class="lfill" style="--c:#00ADD8;width:66%"></span></span>
+          <span class="lcount">4 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span class="ltrack"><span class="lfill" style="--c:#3178C6;width:66%"></span></span>
+          <span class="lcount">4 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#00599C"></span>C++</span>
+          <span class="ltrack"><span class="lfill" style="--c:#00599C;width:50%"></span></span>
+          <span class="lcount">3 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#F7DF1E"></span>JavaScript</span>
+          <span class="ltrack"><span class="lfill" style="--c:#F7DF1E;width:50%"></span></span>
+          <span class="lcount">3 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#ED8B00"></span>Java</span>
+          <span class="ltrack"><span class="lfill" style="--c:#ED8B00;width:33%"></span></span>
+          <span class="lcount">2 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#CE422B"></span>Rust</span>
+          <span class="ltrack"><span class="lfill" style="--c:#CE422B;width:16%"></span></span>
+          <span class="lcount">1 个</span>
+        </div>
+    </div>
+  </div>
+  <div class="wrap section">
+    <div class="insights">
+      <div class="section-head"><h2>💡 今日看点</h2></div>
+      <ul>
+<li><b>NOCA 涨星登顶，但 GitHub 原始榜单首位是 MLflow</b>：NOCA（+2,957）、ui-ux-pro-max-skill（+1,249）与 reverse-api-engineer（+851）分列今日新增前三位；原始榜单首位为 mlflow/mlflow（+14，按新增重排第 17）。GitHub 排序不等于今日涨幅，本报告统一按今日新增 Star 降序呈现。</li>
+<li><b>热度较上一期回落约 53%，榜单扩至 23 席</b>：今日合计新增 <b>+7,233</b> Stars，较 12-23（+15,238 / 20 仓库）回落约 53%。近期走势：12-17 +10,066 → 12-18 +8,143 → 12-21 +6,955 → 12-22 +11,915 → 12-23 +15,238 → 今日 +7,233；榜单席位数则创 12-14 以来新高。</li>
+<li><b>高度分化：前六贡献 92% 增量，前三占 70%</b>：前六（NOCA、ui-ux-pro-max-skill、reverse-api-engineer、RuView、pi、open-code-review）合计 +6,646 Stars，其余 17 个经典项目合计仅 +587；尾仓 solidjs/solid 为 +1，头尾差距约 2,957 倍。</li>
+<li><b>语言分布：Python（6）、Go（4）、TypeScript（4）、C++（3）、JavaScript（3）、Java（2）、Rust（1）</b>：Python 以 6 席居首，TypeScript 与 Go 各 4 席，JavaScript 与 C++ 各 3 席，Java 2 席，Rust 1 席；全部语言均已配置卡片色，无灰色回退。</li>
+<li><b>榜单换血：新面孔 19、延续 4、掉榜 16</b>：相对 12-23，NOCA、ui-ux-pro-max-skill、open-code-review、pi 延续在榜；新进 Kafka、Go、XGBoost、vLLM、n8n、Electron、ESLint、RuView、Hugo、MongoDB、Keycloak、reverse-api-engineer、three.js、esbuild、MLflow、Pydantic、Appwrite、Svelte、Solid，Google GNM、Cinetic、OpenHack、garak 等 16 项退出。换手率约 83%。</li>
+<li><b>AI / Agent 相关 8/23（显式白名单）</b>：NOCA、ui-ux-pro-max-skill、reverse-api-engineer、RuView、pi、open-code-review、vllm、mlflow。非 AI 的 15 项为 three.js（JavaScript 3D 图形库）、n8n（工作流自动化平台（附带原生 AI 能力））、go（编程语言本体）、appwrite（后端云平台（内置 MCP 为附属能力））、pydantic（Python 数据校验库）、svelte（前端框架）、keycloak（身份与访问管理服务）、electron（跨平台桌面应用框架）、kafka（分布式事件流平台）、hugo（静态网站生成器）、mongo（文档型数据库）、xgboost（经典梯度提升机器学习库（非 LLM / 智能体产品））、esbuild（Web 打包构建工具）、eslint（静态代码检查工具）、solid（声明式前端 UI 库）。MLflow 以「Agent / LLM 工程平台」定位计入；n8n 与 Appwrite 的 AI / MCP 属平台附带能力，按既有口径不计入。</li>
+<li><b>主题观察：圣诞平安夜「老牌基建撑规模，智能体拿增量」</b>：19 个新面孔中绝大多数是成立多年的开源基础设施（编程语言、数据库、消息队列、构建工具、前端框架、3D 图形库、身份认证与经典 ML 库），而涨幅前六清一色为智能体、AI 技能或 AI 工程相关项目，呈现明显的两层结构。</li>
+<li><b>里程碑与低星高增</b>：n8n 215,205、ui-ux-pro-max-skill 168,759、golang/go 138,435、electron 124,552、three.js 122,370、RuView 110,149 为今日六座 10 万+ 星仓库，vLLM 99,454 距 10 万仅 546；低星高增代表为 reverse-api-engineer（8,834 星 +851）与 NOCA（11,349 星 +2,957）。无 100 万+ 星项目。</li>
+<li><b>数据可信度</b>：原始 HTML 为 685,157 字节、以 &lt;/html&gt; 完整闭合、含 23 个 Box-row；WebFetch 的 since=daily 独立视图逐项匹配全部仓库、顺序与今日新增（其中 solidjs/solid 为「1 star today」单数写法，已修正解析），合计同为 +7,233。累计 Star 以原始 HTML 为准。</li>
+      </ul>
+    </div>
+  </div>
+  <!--PAGENAV-START-->
+  <nav class="pagenav"><a class="pn-prev" href="github-trending-2026-12-23.html">← 上一个</a><a class="pn-home" href="index.html">🏠 主页</a><span class="disabled">⚡ 最新</span><span class="disabled">下一个 →</span></nav>
+  <!--PAGENAV-END-->
+<div class="footer">
+    🔗 数据来源 <a href="https://github.com/trending" target="_blank">GitHub Trending</a> · 自动生成于 2026年12月24日 CST<br>
+    由 <a href="https://github.com/lph12168x" target="_blank">@lph12168x</a> 维护 · <a href="index.html">日报列表</a>
+  </div>
+  <script>
+    (function(){var t=localStorage.getItem("gh-trending-theme");
+      if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");
+        document.getElementById("themeBtn").innerHTML="☀️ Light";}})();
+    function toggleTheme(){var d=document.documentElement.getAttribute("data-theme")==="dark";
+      if(d){document.documentElement.removeAttribute("data-theme");localStorage.setItem("gh-trending-theme","light");
+        document.getElementById("themeBtn").innerHTML="🌙 Dark";}
+      else{document.documentElement.setAttribute("data-theme","dark");localStorage.setItem("gh-trending-theme","dark");
+        document.getElementById("themeBtn").innerHTML="☀️ Light";}}
+  </script>
+
+</body>
+</html>

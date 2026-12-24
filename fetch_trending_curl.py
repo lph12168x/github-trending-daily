@@ -118,7 +118,7 @@ def parse(src):
         desc = clean(d.group(1)) if d else ""
         m2 = re.search(r'<span itemprop="programmingLanguage">([^<]+)</span>', a)
         lang = m2.group(1).strip() if m2 else ""
-        m3 = re.search(r"([\d,]+)\s*stars today", a)
+        m3 = re.search(r"([\d,]+)\s*stars? today", a)
         today = int(m3.group(1).replace(",", "")) if m3 else 0
         m4 = re.search(r'href="/[^"]+/stargazers"[^>]*>\s*(?:<svg.*?</svg>)?\s*([\d,]+)', a, re.S)
         stars = int(m4.group(1).replace(",", "")) if m4 else 0

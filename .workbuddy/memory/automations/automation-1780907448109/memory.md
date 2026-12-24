@@ -764,3 +764,19 @@
 - **数据结论**：今日新增 **+6,955**（14 仓库），较 12-18 回落约 15%。主题：智能体「技能 + 编排 + 安全」三线集中登场——Cinetic（动态设计技能）、agentic-awesome-skills（3,823+ 技能库）、Claude-Red（攻击性安全技能）为技能层，Harness²/knolo-core/AG-UI/jcode 为编排基础设施，OpenHack 主打 AI 安全；GNM（3D 人体模型）与 immich 代表图形/自托管方向。三强占 47%，2 席破千。里程碑：VoiceStudio 131,569 与 immich 123,006 两座 10 万+；低星高增 knolo-core 845 星 +327、OpenHack 3,003 星 +511；无 100万+。
 - **12:30 午间复核（无重复推送）**：当日 09:47 已完成全流程，本轮仅复核。远端 main = 本地 HEAD = 06667d7；Contents API blob sha 与本地提交对象逐一 MATCH（index 0b33e667、HTML acdaaebd、MD 54d3860d）。云库 2026-12-21 行存在：title 正确、total_today=6955、repo_count=14、jsonb_array_length=14；历史行完整。故未重新生成、提交、push 或 upsert。
 
+## 2026-12-22 (v133)
+- **抓取**：回退 `--resolve 20.27.177.113`，rc=0、606,294 字节、`</html>` 完整、16 个 Box-row；mtime 12:31 新鲜。两趟 WebFetch 独立视图确认 16 仓库/顺序/stars-today 逐项一致，合计 **+11,915**。累计 Star 以原始 HTML 为准。
+- **收录与判定**：全部 16 仓库；相对 12-21 延续 9、新面孔 7、掉榜 5。无政治敏感、无规避访问类。AI 显式白名单 **14/16**；非 AI 为 deepseek-ai/3FS（存储基础设施）与 HuskerMinion/techo5（设备固件/本地语音卫星）。金融分析项目仅技术收录并注明不构成投资建议。
+- **生成**：gen_today_v133.py 复用 v26 引擎，产出 github-trending-2026-12-22.html/.md（亮暗主题），index 更新至 **146 期**、nav 注入 146 页；无缺色。初稿洞察误写第二/第三名，已修正为 GNM 第二、VoiceStudio 第三后生成。
+- **GitHub 推送**：单 commit **457950e**（152 files，含历史页 nav 更新），安全推送到小写规范仓库成功。Contents API blob sha 与本地提交对象逐一 MATCH：index 36667971、日报 HTML 386b3baf、日报 MD bc656b24；远端 main = 本地 HEAD = 457950e。
+- **小程序云库同步**：make_sync_1222.py 生成 1 条 upsert + 4 条 UPDATE（4/4/4/4），dollar-quoting、sql 参数直传，一次通过。回读：report_date=2026-12-22、title 正确、total_today=11915、repo_count=16、jsonb_array_length=16、gain_sum=11915、names 顺序与日报一致；历史行完好。
+- **数据结论**：今日新增 **+11,915**（16 仓库），较 12-21 回升约 **71%**，为 12-16 以来最高。主题从技能管理扩展到多模态交付与安全验证：Cinetic/GNM/VoiceStudio 三强占 45%，4 席破千。原始榜首 agentic-awesome-skills（+753）按涨幅重排第六。ECC 326,400、VoiceStudio 133,421、daily_stock_analysis 78,267 为高星仓库；GNM/Cinetic 低星高增；无 100 万+。
+
+## 2026-12-23 (v134)
+- **抓取**：直连两次原始快照完全一致，646,023 字节、`</html>` 完整、20 个 Box-row，今日新增 **+15,238**；WebFetch `since=daily` 的 20 仓库/顺序/stars-today 逐项匹配。另一个默认视图曾短暂出现 raw 中不存在的 reverse-api-engineer，未纳入。
+- **收录与判定**：全部 20 仓库；相对 12-22 延续 10、新面孔 10、掉榜 6。无政治敏感、无规避访问类。AI 显式白名单 **17/20**；非 AI 为 3FS（存储）、Vite（构建工具）、Bootstrap（前端框架）。Vibe-Trading 注明不构成投资建议；Deep-Live-Cam 注明授权与合成内容标识要求。
+- **生成**：gen_today_v134.py 复用 v26 引擎，产出 github-trending-2026-12-23.html/.md（亮暗主题），index 更新至 **147 期**、nav 注入 147 页；语言色齐全。较 12-22（+11,915/16）回升约 **28%**。
+- **GitHub 推送**：单 commit **1c3a3af**（150 files，含历史页 nav 更新），安全推送成功。Contents API blob sha 逐一 MATCH：index 55572d4a、日报 HTML 34198f4d、日报 MD c6713ffe；远端 main = 本地 HEAD = 1c3a3af。
+- **小程序云库同步**：make_sync_1223.py 生成单条完整 upsert（4,808 字符、dollar-quoting），exec_sql 直传一次成功。回读：report_date=2026-12-23、title 正确、total_today=15238、repo_count=20、jsonb_array_length=20、gain_sum=15238、ranks 1..20、降序校验 true；top1=NVIDIA/NOCA(+2518)，desc 长度 43~115 无损；历史行完好。
+- **数据结论**：今日新增 **+15,238**（20 仓库），较 12-22 回升约 **28%**，为 12-16 以来最高。主题：计算机使用智能体（NOCA）、技能与设计生态、智能体运行时、应用/模型/代码安全扫描同榜。三强 NOCA/GNM/Cinetic 占 **45%**，5 席破千。Bootstrap、ui-ux-pro-max-skill、pi、Deep-Live-Cam 为四座 10 万+；无 100 万+。
+
