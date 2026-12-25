@@ -780,3 +780,11 @@
 - **小程序云库同步**：make_sync_1223.py 生成单条完整 upsert（4,808 字符、dollar-quoting），exec_sql 直传一次成功。回读：report_date=2026-12-23、title 正确、total_today=15238、repo_count=20、jsonb_array_length=20、gain_sum=15238、ranks 1..20、降序校验 true；top1=NVIDIA/NOCA(+2518)，desc 长度 43~115 无损；历史行完好。
 - **数据结论**：今日新增 **+15,238**（20 仓库），较 12-22 回升约 **28%**，为 12-16 以来最高。主题：计算机使用智能体（NOCA）、技能与设计生态、智能体运行时、应用/模型/代码安全扫描同榜。三强 NOCA/GNM/Cinetic 占 **45%**，5 席破千。Bootstrap、ui-ux-pro-max-skill、pi、Deep-Live-Cam 为四座 10 万+；无 100 万+。
 
+## 2026-12-24 (v135)
+- **抓取（直连一次即通）**：plain DNS rc=0、685,157 字节、`</html>` 完整、**23 个 Box-row**；mtime 12:31:10 > 抓取前 12:30:54，新鲜度成立。WebFetch since=daily 独立视图 23 仓库/顺序/stars-today 逐项一致，合计 **+7,233**。⚠️ 修复 `fetch_trending_curl.py` 正则 `stars today` → `stars? today`（solidjs/solid 为「1 star today」单数，原脚本误解析为 0）。
+- **收录与判定**：全部 23 仓库；相对 12-23 延续 4（NOCA/ui-ux-pro-max-skill/open-code-review/pi）、新面孔 19、掉榜 16。无政治敏感、无规避访问类。AI 显式白名单 **8/23**（NOCA、ui-ux-pro-max-skill、reverse-api-engineer、RuView[WiFi DensePose 预训练模型]、pi、open-code-review、vllm、mlflow；n8n/Appwrite 的 AI/MCP 属平台附属能力按 dbx 口径非 AI，xgboost 为经典 ML 库非 AI）。语言 Python(6)/TS(4)/Go(4)/JS(3)/C++(3)/Java(2)/Rust(1)，色表齐全。
+- **生成**：新建 gen_today_v135.py（复用 v26 引擎，23 条中文简介 + 9 条洞察，百分比运行时 round() 计算）。产出 github-trending-2026-12-24.html/.md，index 更新至 **148 期**、nav 注入 148 页。较 12-23（+15,238/20）回落约 **53%**。
+- **GitHub 推送（安全命令一次成功）**：单 commit **5eb2d53**（git add -u + 5 个新产物），带 `-c http.version=HTTP/1.1 -c http.postBuffer=104857600`。Contents API blob sha 逐一 MATCH：index 8e25b2d6、日报 HTML d9e47048、日报 MD a336e00e；远端 main = 本地 HEAD = 5eb2d53。
+- **小程序云库同步（成功，单条 upsert 直传 sql 一次通过）**：make_sync_1224.py 输出 5,070 字符 dollar-quoting upsert，`sql` 参数直传（无需 base64）。回读校验：report_date=2026-12-24、title 正确、total_today=7233、repo_count=23、jsonb_array_length=23、gain_sum=7233、ranks 1..23、gains 严格降序、desc 长度 33~99 无损；top1=NVIDIA/NOCA；历史行完好。
+- **数据结论**：圣诞平安夜「老牌基建撑规模，智能体拿增量」：+7,233（23 仓库），较上期回落约 53% 但席位数创 12-14 以来新高。涨星冠军 NVIDIA/NOCA(+2,957，连续第二日登顶) ≠ 原始榜单首位 mlflow/mlflow(+14，重排第 17)。前六贡献 **92%**、前三 **70%**，其余 17 个经典项目合计仅 +587。6 座 10 万+：n8n 215,205 / ui-ux 168,759 / golang/go 138,435 / electron 124,552 / three.js 122,370 / RuView 110,149，vLLM 99,454 距 10 万仅 546；无 100 万+。
+

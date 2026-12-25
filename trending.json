@@ -1,186 +1,146 @@
 [
-  {
-    "name": "mlflow/mlflow",
-    "lang": "Python",
-    "stars": 29638,
-    "forks": 6808,
-    "today": 14,
-    "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
-  },
-  {
-    "name": "pydantic/pydantic",
-    "lang": "Python",
-    "stars": 30241,
-    "forks": 3409,
-    "today": 34,
-    "desc": "Data validation using Python type hints"
-  },
-  {
-    "name": "apache/kafka",
-    "lang": "Java",
-    "stars": 34480,
-    "forks": 15793,
-    "today": 17,
-    "desc": "Apache Kafka - A distributed event streaming platform"
-  },
-  {
-    "name": "solidjs/solid",
-    "lang": "TypeScript",
-    "stars": 37220,
-    "forks": 1264,
-    "today": 1,
-    "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces."
-  },
-  {
-    "name": "sveltejs/svelte",
-    "lang": "JavaScript",
-    "stars": 90261,
-    "forks": 5455,
-    "today": 24,
-    "desc": "web development for the rest of us"
-  },
-  {
-    "name": "golang/go",
-    "lang": "Go",
-    "stars": 138435,
-    "forks": 19607,
-    "today": 45,
-    "desc": "The Go programming language"
-  },
-  {
-    "name": "dmlc/xgboost",
-    "lang": "C++",
-    "stars": 29192,
-    "forks": 9049,
-    "today": 5,
-    "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
-  },
-  {
-    "name": "vllm-project/vllm",
-    "lang": "Python",
-    "stars": 99454,
-    "forks": 26731,
-    "today": 55,
-    "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs"
-  },
-  {
-    "name": "n8n-io/n8n",
-    "lang": "TypeScript",
-    "stars": 215205,
-    "forks": 61971,
-    "today": 139,
-    "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
-  },
-  {
-    "name": "electron/electron",
-    "lang": "C++",
-    "stars": 124552,
-    "forks": 18021,
-    "today": 17,
-    "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS"
-  },
-  {
-    "name": "eslint/eslint",
-    "lang": "JavaScript",
-    "stars": 27789,
-    "forks": 5241,
-    "today": 4,
-    "desc": "Find and fix problems in your JavaScript code."
-  },
-  {
-    "name": "ruvnet/RuView",
-    "lang": "Rust",
-    "stars": 110149,
-    "forks": 14186,
-    "today": 649,
-    "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
-  },
-  {
-    "name": "gohugoio/hugo",
-    "lang": "Go",
-    "stars": 90933,
-    "forks": 8494,
-    "today": 14,
-    "desc": "The world’s fastest framework for building websites."
-  },
-  {
-    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "lang": "Python",
-    "stars": 168759,
-    "forks": 17623,
-    "today": 1249,
-    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
-  },
-  {
-    "name": "mongodb/mongo",
-    "lang": "C++",
-    "stars": 28804,
-    "forks": 5881,
-    "today": 7,
-    "desc": "The MongoDB Database"
-  },
-  {
-    "name": "keycloak/keycloak",
-    "lang": "Java",
-    "stars": 38642,
-    "forks": 9420,
-    "today": 23,
-    "desc": "Open Source Identity and Access Management For Modern Applications and Services"
-  },
-  {
-    "name": "kalil0321/reverse-api-engineer",
-    "lang": "Python",
-    "stars": 8834,
-    "forks": 872,
-    "today": 851,
-    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-  },
-  {
-    "name": "NVIDIA/NOCA",
-    "lang": "Python",
-    "stars": 11349,
-    "forks": 940,
-    "today": 2957,
-    "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
-  },
-  {
-    "name": "earendil-works/pi",
-    "lang": "TypeScript",
-    "stars": 129049,
-    "forks": 16772,
-    "today": 526,
-    "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
-  },
-  {
-    "name": "appwrite/appwrite",
-    "lang": "TypeScript",
-    "stars": 59263,
-    "forks": 5941,
-    "today": 34,
-    "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more"
-  },
-  {
-    "name": "alibaba/open-code-review",
-    "lang": "Go",
-    "stars": 60468,
-    "forks": 4682,
-    "today": 414,
-    "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
-  },
-  {
-    "name": "mrdoob/three.js",
-    "lang": "JavaScript",
-    "stars": 122370,
-    "forks": 37475,
-    "today": 150,
-    "desc": "JavaScript 3D Library."
-  },
-  {
-    "name": "evanw/esbuild",
-    "lang": "Go",
-    "stars": 40346,
-    "forks": 1448,
-    "today": 4,
-    "desc": "An extremely fast bundler for the web"
-  }
+ {
+  "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "lang": "Python",
+  "stars": 170392,
+  "forks": 17747,
+  "today": 1251,
+  "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+ },
+ {
+  "name": "google-gemini/demolab",
+  "lang": "JavaScript",
+  "stars": 9551,
+  "forks": 599,
+  "today": 560,
+  "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+ },
+ {
+  "name": "google/skills",
+  "lang": "Python",
+  "stars": 27517,
+  "forks": 2275,
+  "today": 267,
+  "desc": "Agent Skills for Google products and technologies"
+ },
+ {
+  "name": "NVIDIA/NOCA",
+  "lang": "Python",
+  "stars": 12468,
+  "forks": 1060,
+  "today": 1669,
+  "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+ },
+ {
+  "name": "earendil-works/pi",
+  "lang": "TypeScript",
+  "stars": 129482,
+  "forks": 16824,
+  "today": 422,
+  "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+ },
+ {
+  "name": "stablyai/orca",
+  "lang": "TypeScript",
+  "stars": 211415,
+  "forks": 13729,
+  "today": 3035,
+  "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+ },
+ {
+  "name": "kalil0321/reverse-api-engineer",
+  "lang": "Python",
+  "stars": 10296,
+  "forks": 959,
+  "today": 986,
+  "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+ },
+ {
+  "name": "f/prompts.chat",
+  "lang": "MDX",
+  "stars": 181256,
+  "forks": 22937,
+  "today": 127,
+  "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
+ },
+ {
+  "name": "hacksider/Deep-Live-Cam",
+  "lang": "Python",
+  "stars": 102050,
+  "forks": 14852,
+  "today": 450,
+  "desc": "real time face swap and one-click video deepfake with only a single image"
+ },
+ {
+  "name": "alibaba/open-code-review",
+  "lang": "Go",
+  "stars": 60930,
+  "forks": 4710,
+  "today": 444,
+  "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+ },
+ {
+  "name": "BerriAI/litellm",
+  "lang": "Python",
+  "stars": 65827,
+  "forks": 14387,
+  "today": 75,
+  "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+ },
+ {
+  "name": "fastrepl/anarlog",
+  "lang": "Rust",
+  "stars": 14253,
+  "forks": 1055,
+  "today": 373,
+  "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+ },
+ {
+  "name": "anthropics/skills",
+  "lang": "Python",
+  "stars": 211972,
+  "forks": 24708,
+  "today": 414,
+  "desc": "Public repository for Agent Skills"
+ },
+ {
+  "name": "pingdotgg/t3code",
+  "lang": "TypeScript",
+  "stars": 111202,
+  "forks": 18381,
+  "today": 1051,
+  "desc": "The best way to control Claude Code, Codex and more from any computer or phone"
+ },
+ {
+  "name": "anthropics/sandbox-runtime",
+  "lang": "TypeScript",
+  "stars": 8450,
+  "forks": 760,
+  "today": 435,
+  "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container."
+ },
+ {
+  "name": "pydantic/monty",
+  "lang": "Rust",
+  "stars": 9915,
+  "forks": 587,
+  "today": 118,
+  "desc": "A secure Python sandbox, written in Rust, for code written by AI."
+ },
+ {
+  "name": "Thysrael/Horizon",
+  "lang": "Python",
+  "stars": 17151,
+  "forks": 2474,
+  "today": 361,
+  "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+ },
+ {
+  "name": "x119/OpenIHU",
+  "lang": "Python",
+  "stars": 257,
+  "forks": 53,
+  "today": 37,
+  "desc": "Take control of your Volvo."
+ }
 ]
