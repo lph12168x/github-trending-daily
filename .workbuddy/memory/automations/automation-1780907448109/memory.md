@@ -788,3 +788,19 @@
 - **小程序云库同步（成功，单条 upsert 直传 sql 一次通过）**：make_sync_1224.py 输出 5,070 字符 dollar-quoting upsert，`sql` 参数直传（无需 base64）。回读校验：report_date=2026-12-24、title 正确、total_today=7233、repo_count=23、jsonb_array_length=23、gain_sum=7233、ranks 1..23、gains 严格降序、desc 长度 33~99 无损；top1=NVIDIA/NOCA；历史行完好。
 - **数据结论**：圣诞平安夜「老牌基建撑规模，智能体拿增量」：+7,233（23 仓库），较上期回落约 53% 但席位数创 12-14 以来新高。涨星冠军 NVIDIA/NOCA(+2,957，连续第二日登顶) ≠ 原始榜单首位 mlflow/mlflow(+14，重排第 17)。前六贡献 **92%**、前三 **70%**，其余 17 个经典项目合计仅 +587。6 座 10 万+：n8n 215,205 / ui-ux 168,759 / golang/go 138,435 / electron 124,552 / three.js 122,370 / RuView 110,149，vLLM 99,454 距 10 万仅 546；无 100 万+。
 
+## 2026-12-25 (v136)
+- **抓取（直连一次即通）**：plain DNS rc=0、625,549 字节、`</html>` 完整、**18 个 Box-row**；mtime 12:31:34 > 抓取前 12:31:17，新鲜度成立。WebFetch since=daily 独立视图 18 仓库/顺序/stars-today 逐项一致，合计 **+12,075**；累计星数以原始 HTML 为准。
+- **收录与判定**：全部 18 仓库；相对 12-24 延续 5、新面孔 13、掉榜 18（换手率约 72%）。无政治敏感、无规避访问类。AI 显式白名单 **17/18**，唯一非 AI 为 x119/OpenIHU（沃尔沃 Sensus 车机应用开发社区）；Deep-Live-Cam 沿用 12-23 口径收录并注明授权与合成标识要求；sandbox-runtime / monty 因专为 AI 智能体与 AI 生成代码提供隔离而计入。README 已核验 orca、demolab、google/skills、monty、sandbox-runtime、OpenIHU。语言 Python(9)/TS(4)/Rust(2)/JS/Go/MDX 各 1，**MDX #FCB32C 在脚本内 `LANG_COLORS.update` 补齐**，无 #888888 回退。
+- **生成**：gen_today_v136.py 复用 v26 引擎，产出 github-trending-2026-12-25.html（18 卡片、亮暗主题）/ .md，index 更新至 **149 期**、nav 注入 149 页；百分比均运行时 round() 计算。
+- **GitHub 推送（安全命令一次成功）**：单 commit **bc62578**（`git add -u` + 2 个新产物），带 `-c http.version=HTTP/1.1 -c http.postBuffer=104857600`。Contents API blob sha 逐一 MATCH：index 341eebab、日报 HTML 2b71d309、日报 MD 59ab5839；远端 main = 本地 HEAD = bc62578。
+- **小程序云库同步（成功，单条 upsert 一次通过）**：make_sync_1225.py 生成 4,444 字符 dollar-quoting upsert，以 `sqlBase64` 传参（避免长中文 JSON 转录误差；直传 sql 亦可）。回读校验：report_date=2026-12-25、title 正确、total_today=12075、repo_count=18、jsonb_array_length=18、gain_sum=12075、top1=stablyai/orca(+3035)、尾仓 x119/OpenIHU 中文简介 82 字无损；历史行完好。
+- **数据结论**：智能体「调度台 + 技能库 + 安全沙箱」三层同榜：+12,075（18 仓库），较 12-24 回升约 **67%**，重回 1.2 万档。涨星冠军 stablyai/orca(+3,035，自带订阅额度批量跑编码智能体集群) ≠ 原始榜单首位 ui-ux-pro-max-skill(+1,251，重排第 3)。前三占 **49%**、前六 **58%**；6 座 10 万+：anthropics/skills 211,972、orca 211,415、prompts.chat 181,256、ui-ux 170,392、pi 129,482、Deep-Live-Cam 102,050；无 100 万+。官方技能层集中登场（google-gemini/demolab、google/skills、anthropics/skills），安全隔离层为 sandbox-runtime 与 monty。
+
+## 2026-12-26 (v137)
+- **抓取（直连一次即通）**：plain DNS rc=0、**588,660 字节**、`</html>` 完整、**15 个 Box-row**，mtime 12:31:49 > 抓前 12:31:31，新鲜度成立。WebFetch since=daily 独立视图 15 仓库/顺序/stars-today 逐项匹配，原始合计 **+11,245**。
+- **内容判定（新增 VPN 剔除先例）**：`armanlife/arman-vpn-client`（Go，+340，非官方 Mozilla VPN 客户端）经 README 核实具备 TLS 分片、上游 SOCKS5 代理、中继服务器与 Firefox TLS 指纹伪装等规避网络封锁能力，按「不收录 VPN / 代理 / 规避访问类工具」口径**剔除**；其余 14 个全部收录，合计 **+10,905**。AI 显式白名单 **13/14**，唯一非 AI 为 `Gamer92000/echo-dot-assist`（Echo 本地语音卫星）；`thesysdev/openui` 经 README 核实为模型生成 UI 框架计入 AI。语言 Dart/Python/TS/JS/Go/Rust/C 全部已内置色表，无 #888888 回退。
+- **生成**：`gen_today_v137.py`（复用 v26 引擎，百分比均运行时 round() 计算）。产出 github-trending-2026-12-26.html/.md（亮/暗主题），index.html 更新至 **150 期**，nav 注入 150 页。
+- **GitHub 推送（安全命令一次成功）**：单 commit **7a5343f**（153 files），带 `-c http.version=HTTP/1.1 -c http.postBuffer=104857600`。Contents API blob sha 逐一 MATCH：index 1d6359cf、日报 HTML 06e4f64c、日报 MD 2e4e5d19；远端 main = 本地 HEAD = 7a5343f。
+- **小程序云库同步（成功，单条 upsert 一次通过）**：make_sync_1226.py 生成 3,790 字符 dollar-quoting upsert，`sqlBase64` 传参。回读校验：report_date=2026-12-26、title 正确、total_today=10905、repo_count=14、jsonb_array_length=14、gain_sum=10905、ranks_ok=true、desc 长度 61~153 无损；历史行完好。
+- **数据结论**：智能体「口袋控制台 + 技能层 + 生成式 UI」：+10,905（14 仓库），较 12-25 回落约 **10%**。涨星冠军 `ccch1mneyyy/dsh-Go`(+2,375) ≠ 原始榜单首位 `Thysrael/Horizon`(+950，重排第 5)。前三占 **54%**、前六 **82%**，头尾差 34 倍；5 座 10 万+：ui-ux 171,952、t3code 112,436、dsh-Go 78,069、litellm 66,088、open-code-review 61,330；无 100 万+。新面孔 4（dsh-Go/dsh-TUI/echo-dot-assist/agent-sprite-forge）、回归 2（openui 上次 12-09、mlflow 上次 12-24）、延续 8、掉榜 10。
+

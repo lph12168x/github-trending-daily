@@ -1,146 +1,122 @@
 [
  {
+  "name": "Thysrael/Horizon",
+  "lang": "Python",
+  "stars": 19819,
+  "forks": 2732,
+  "today": 1276,
+  "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+ },
+ {
+  "name": "0x0funky/agent-sprite-forge",
+  "lang": "Python",
+  "stars": 8165,
+  "forks": 775,
+  "today": 512,
+  "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+ },
+ {
   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
   "lang": "Python",
-  "stars": 170392,
-  "forks": 17747,
-  "today": 1251,
+  "stars": 173172,
+  "forks": 17970,
+  "today": 1299,
   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
  },
  {
-  "name": "google-gemini/demolab",
-  "lang": "JavaScript",
-  "stars": 9551,
-  "forks": 599,
-  "today": 560,
-  "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
- },
- {
-  "name": "google/skills",
-  "lang": "Python",
-  "stars": 27517,
-  "forks": 2275,
-  "today": 267,
-  "desc": "Agent Skills for Google products and technologies"
- },
- {
-  "name": "NVIDIA/NOCA",
-  "lang": "Python",
-  "stars": 12468,
-  "forks": 1060,
-  "today": 1669,
-  "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
- },
- {
-  "name": "earendil-works/pi",
-  "lang": "TypeScript",
-  "stars": 129482,
-  "forks": 16824,
-  "today": 422,
-  "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
- },
- {
-  "name": "stablyai/orca",
-  "lang": "TypeScript",
-  "stars": 211415,
-  "forks": 13729,
-  "today": 3035,
-  "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+  "name": "google/or-tools",
+  "lang": "C++",
+  "stars": 15414,
+  "forks": 2690,
+  "today": 207,
+  "desc": "Google's Operations Research tools:"
  },
  {
   "name": "kalil0321/reverse-api-engineer",
   "lang": "Python",
-  "stars": 10296,
-  "forks": 959,
-  "today": 986,
+  "stars": 13121,
+  "forks": 1201,
+  "today": 1380,
   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
  },
  {
-  "name": "f/prompts.chat",
-  "lang": "MDX",
-  "stars": 181256,
-  "forks": 22937,
-  "today": 127,
-  "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
+  "name": "anthropics/claude-code-action",
+  "lang": "TypeScript",
+  "stars": 11056,
+  "forks": 2422,
+  "today": 253,
+  "desc": ""
  },
  {
-  "name": "hacksider/Deep-Live-Cam",
-  "lang": "Python",
-  "stars": 102050,
-  "forks": 14852,
-  "today": 450,
-  "desc": "real time face swap and one-click video deepfake with only a single image"
+  "name": "thesysdev/openui",
+  "lang": "TypeScript",
+  "stars": 26917,
+  "forks": 1755,
+  "today": 938,
+  "desc": "The Open Standard for Generative UI"
  },
  {
   "name": "alibaba/open-code-review",
   "lang": "Go",
-  "stars": 60930,
-  "forks": 4710,
-  "today": 444,
+  "stars": 61961,
+  "forks": 4801,
+  "today": 433,
   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
  },
  {
-  "name": "BerriAI/litellm",
+  "name": "google-gemini/demolab",
+  "lang": "JavaScript",
+  "stars": 10855,
+  "forks": 668,
+  "today": 740,
+  "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+ },
+ {
+  "name": "future-agi/future-agi",
   "lang": "Python",
-  "stars": 65827,
-  "forks": 14387,
-  "today": 75,
-  "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+  "stars": 6557,
+  "forks": 804,
+  "today": 906,
+  "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0."
  },
  {
-  "name": "fastrepl/anarlog",
-  "lang": "Rust",
-  "stars": 14253,
-  "forks": 1055,
-  "today": 373,
-  "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
- },
- {
-  "name": "anthropics/skills",
+  "name": "sergebulaev/linkedin-skills",
   "lang": "Python",
-  "stars": 211972,
-  "forks": 24708,
-  "today": 414,
-  "desc": "Public repository for Agent Skills"
+  "stars": 7366,
+  "forks": 1123,
+  "today": 71,
+  "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
  },
  {
-  "name": "pingdotgg/t3code",
+  "name": "meta/astryx",
   "lang": "TypeScript",
-  "stars": 111202,
-  "forks": 18381,
-  "today": 1051,
-  "desc": "The best way to control Claude Code, Codex and more from any computer or phone"
+  "stars": 37887,
+  "forks": 2874,
+  "today": 183,
+  "desc": "An open source design system that's fully customizable and agent ready"
  },
  {
-  "name": "anthropics/sandbox-runtime",
+  "name": "RxinnotRstar/Rxinns-video-museum",
+  "lang": "JavaScript",
+  "stars": 6395,
+  "forks": 393,
+  "today": 930,
+  "desc": "收录某些奇怪的视频。"
+ },
+ {
+  "name": "opendatalab/MinerU",
+  "lang": "Python",
+  "stars": 86464,
+  "forks": 7070,
+  "today": 71,
+  "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+ },
+ {
+  "name": "agegr/pi-web",
   "lang": "TypeScript",
-  "stars": 8450,
-  "forks": 760,
-  "today": 435,
-  "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container."
- },
- {
-  "name": "pydantic/monty",
-  "lang": "Rust",
-  "stars": 9915,
-  "forks": 587,
-  "today": 118,
-  "desc": "A secure Python sandbox, written in Rust, for code written by AI."
- },
- {
-  "name": "Thysrael/Horizon",
-  "lang": "Python",
-  "stars": 17151,
-  "forks": 2474,
-  "today": 361,
-  "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
- },
- {
-  "name": "x119/OpenIHU",
-  "lang": "Python",
-  "stars": 257,
-  "forks": 53,
-  "today": 37,
-  "desc": "Take control of your Volvo."
+  "stars": 9348,
+  "forks": 1421,
+  "today": 157,
+  "desc": "Web UI for the pi coding agent"
  }
 ]
