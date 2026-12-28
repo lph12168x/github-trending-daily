@@ -804,3 +804,11 @@
 - **小程序云库同步（成功，单条 upsert 一次通过）**：make_sync_1226.py 生成 3,790 字符 dollar-quoting upsert，`sqlBase64` 传参。回读校验：report_date=2026-12-26、title 正确、total_today=10905、repo_count=14、jsonb_array_length=14、gain_sum=10905、ranks_ok=true、desc 长度 61~153 无损；历史行完好。
 - **数据结论**：智能体「口袋控制台 + 技能层 + 生成式 UI」：+10,905（14 仓库），较 12-25 回落约 **10%**。涨星冠军 `ccch1mneyyy/dsh-Go`(+2,375) ≠ 原始榜单首位 `Thysrael/Horizon`(+950，重排第 5)。前三占 **54%**、前六 **82%**，头尾差 34 倍；5 座 10 万+：ui-ux 171,952、t3code 112,436、dsh-Go 78,069、litellm 66,088、open-code-review 61,330；无 100 万+。新面孔 4（dsh-Go/dsh-TUI/echo-dot-assist/agent-sprite-forge）、回归 2（openui 上次 12-09、mlflow 上次 12-24）、延续 8、掉榜 10。
 
+## 2026-12-27 (v138)
+- **抓取（直连一次即通）**：plain DNS rc=0、**584,642 字节**、`</html>` 完整、**15 个 Box-row**，mtime 12:30:56 > 抓前 12:30:43，新鲜度成立。WebFetch since=daily 独立视图 15 仓库/顺序/stars-today 逐项匹配，原始合计 **+9,356**。
+- **收录与判定**：全部 15 仓库收录，无政治敏感、无 VPN / 代理 / 规避访问类。RxinnotRstar/Rxinns-video-museum 经 README 核实为「失传梗视频档案」，收录标准明确排除法律政治红线内容并附健康提示。AI 显式白名单 **12/15**，非 AI 3 个：google/or-tools、meta/astryx、Rxinns-video-museum；MinerU 因「LLM-ready / Agentic workflows」定位计入。语言 Python(7)/TS(4)/JS(2)/C++(1)/Go(1)，色表齐全，无 #888888 回退。
+- **生成**：`gen_today_v138.py`（复用 v26 引擎，百分比均运行时 round() 计算）。产出 github-trending-2026-12-27.html/.md（亮/暗主题），index.html 更新至 **151 期**，nav 注入 151 页。
+- **GitHub 推送（安全命令一次成功）**：单 commit **8947624**（156 files），带 `-c http.version=HTTP/1.1 -c http.postBuffer=104857600`。Contents API blob sha 逐一 MATCH：index c666438d、日报 HTML a5576d80、日报 MD 9f9c0483；远端 main = 本地 HEAD = 8947624。
+- **小程序云库同步（成功，单条 upsert 一次通过）**：make_sync_1227.py 生成 4,064 字符 dollar-quoting upsert，`sqlBase64` 传参。回读校验：report_date=2026-12-27、title 正确、total_today=9356、repo_count=15、jsonb_array_length=15、gain_sum=9356、desc 长度 63~146 无损；top1=kalil0321/reverse-api-engineer(+1380)；历史行完好。
+- **数据结论**：技能层持续扩张 + 官方动作同日登榜：+9,356（15 仓库），较 12-26 回落约 **14%**，连续两日回落。涨星冠军 `kalil0321/reverse-api-engineer`(+1,380) ≠ 原始榜单首位 `Thysrael/Horizon`(+1,276，重排第 3)。前三占 **42%**、前六 **72%**，头尾差 19 倍；唯一 10 万+ 为 ui-ux-pro-max-skill 173,172，MinerU 86,464、open-code-review 61,961 紧随；无 100 万+。新面孔 5（or-tools/claude-code-action/future-agi/linkedin-skills/Rxinns-video-museum）、回归 3（astryx/pi-web/MinerU）、延续 7、掉榜 7。
+
