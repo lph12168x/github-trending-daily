@@ -812,3 +812,11 @@
 - **小程序云库同步（成功，单条 upsert 一次通过）**：make_sync_1227.py 生成 4,064 字符 dollar-quoting upsert，`sqlBase64` 传参。回读校验：report_date=2026-12-27、title 正确、total_today=9356、repo_count=15、jsonb_array_length=15、gain_sum=9356、desc 长度 63~146 无损；top1=kalil0321/reverse-api-engineer(+1380)；历史行完好。
 - **数据结论**：技能层持续扩张 + 官方动作同日登榜：+9,356（15 仓库），较 12-26 回落约 **14%**，连续两日回落。涨星冠军 `kalil0321/reverse-api-engineer`(+1,380) ≠ 原始榜单首位 `Thysrael/Horizon`(+1,276，重排第 3)。前三占 **42%**、前六 **72%**，头尾差 19 倍；唯一 10 万+ 为 ui-ux-pro-max-skill 173,172，MinerU 86,464、open-code-review 61,961 紧随；无 100 万+。新面孔 5（or-tools/claude-code-action/future-agi/linkedin-skills/Rxinns-video-museum）、回归 3（astryx/pi-web/MinerU）、延续 7、掉榜 7。
 
+## 2026-12-28 (v139)
+- **抓取（直连一次即通，9 秒）**：plain DNS rc=0、**561,798 字节**、`</html>` 完整、**13 个 Box-row**，mtime 12:31:30 > 抓前 12:31:22，新鲜度成立。WebFetch since=daily 独立视图 13 仓库/顺序/stars-today 逐项匹配，原始合计 **+9,501**。
+- **收录与判定**：全部 13 仓库收录，无政治敏感、无 VPN / 代理 / 规避访问服务类。`yushui2022/Moltskin-Browser` 经 README 核实为反指纹浏览器，明确声明「不提供 VPN、代理或网络规避服务，不含 CAPTCHA 绕过工具」，中性收录。AI 显式白名单 **9/13**，非 AI 4：google/or-tools、Moltskin-Browser、HeyPuter/everything、NVIDIA/warp（按 PyTorch 底层框架先例）。语言 Python(8)/JS(2)/TS(2)/C++(1)，色表齐全，无 #888888 回退。
+- **生成**：`gen_today_v139.py`（复用 v26 引擎，百分比均运行时 round() 计算）。产出 github-trending-2026-12-28.html/.md（亮/暗主题），index.html 更新至 **152 期**，nav 注入 152 页。
+- **GitHub 推送（连续 3 次 HTTP 408 后重试成功）**：单 commit **f66510b**（158 files）。⚠️ 前三次 `git push` 均报 `RPC failed; HTTP 408`，`ls-remote` 确认远端未更新；带 `GIT_TRACE=1 GIT_CURL_VERBOSE=1` 的第 4 次直接成功（384 KB pack，经代理 192.168.203.82），说明为偶发网关超时，按「ls-remote 确认未更新后继续重试」处理即可。Contents API blob sha 逐一 MATCH：index 63baa934、日报 HTML 0f4cd5fd、日报 MD e1e23d8a；远端 main = 本地 HEAD = f66510b。
+- **小程序云库同步（成功，单条 upsert 一次通过）**：make_sync_1228.py 生成 3,456 字符 dollar-quoting upsert，`sql` 参数直传。回读校验：report_date=2026-12-28、title 正确、total_today=9501、repo_count=13、jsonb_array_length=13、gain_sum=9501、ranks 1..13、desc 长度 46~145 无损；top1=Panniantong/Agent-Reach(+1913)；历史行完好。
+- **数据结论**：智能体信息入口与技能层领跑，经典模型/基建回归：+9,501（13 仓库），较 12-27 微升约 **2%**，结束两日回落。涨星冠军 `Panniantong/Agent-Reach`(+1,913) ≠ 原始榜单首位 `Thysrael/Horizon`(+1,579，重排第 2)。前三占 **53%**、前六 **78%**，头尾差 33 倍；两座 10 万+：Agent-Reach 127,192、openai/whisper 116,445，MinerU 87,431 紧随；无 100 万+。新面孔 5（everything/NVIDIA/warp/Moltskin-Browser/whisper/lusor）、回归 1（Agent-Reach，上次 10-27）、延续 7、掉榜 8。
+
