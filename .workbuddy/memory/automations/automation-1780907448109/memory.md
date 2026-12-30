@@ -820,3 +820,11 @@
 - **小程序云库同步（成功，单条 upsert 一次通过）**：make_sync_1228.py 生成 3,456 字符 dollar-quoting upsert，`sql` 参数直传。回读校验：report_date=2026-12-28、title 正确、total_today=9501、repo_count=13、jsonb_array_length=13、gain_sum=9501、ranks 1..13、desc 长度 46~145 无损；top1=Panniantong/Agent-Reach(+1913)；历史行完好。
 - **数据结论**：智能体信息入口与技能层领跑，经典模型/基建回归：+9,501（13 仓库），较 12-27 微升约 **2%**，结束两日回落。涨星冠军 `Panniantong/Agent-Reach`(+1,913) ≠ 原始榜单首位 `Thysrael/Horizon`(+1,579，重排第 2)。前三占 **53%**、前六 **78%**，头尾差 33 倍；两座 10 万+：Agent-Reach 127,192、openai/whisper 116,445，MinerU 87,431 紧随；无 100 万+。新面孔 5（everything/NVIDIA/warp/Moltskin-Browser/whisper/lusor）、回归 1（Agent-Reach，上次 10-27）、延续 7、掉榜 8。
 
+## 2026-12-29 (v140)
+- **抓取（直连一次即通）**：plain DNS rc=0、**542,648 字节**（磁盘 CRLF 542,701）、`</html>` 完整、**11 个 Box-row**，mtime 12:32:19 > 抓前 12:31:57，新鲜度成立。WebFetch since=daily 独立视图 11 仓库/顺序/stars-today 逐项匹配，原始合计 **+12,682**。
+- **收录与判定**：全部 11 仓库收录，无政治敏感、无 VPN / 代理 / 规避访问服务类。`BitterSecurity/Decepticon` 经 README 核实为授权红队自主攻防智能体，明确要求事先取得系统所有者书面授权，中性收录并注明合规要求；`yushui2022/Moltskin-Browser` 沿用 12-28 README 核验结论；`thisnick/agent-wechat` 经 README 核实本体为 Rust 开源微信客户端（AI 智能体为接入场景），按 dbx 先例不计 AI。AI 显式白名单 **7/11**，非 AI 4：agent-wechat、google/or-tools、Moltskin-Browser、NVIDIA/warp。语言 Python(8)/TS/Rust/C++ 各 1，色表齐全。
+- **生成**：`gen_today_v140.py`（复用 v26 引擎，百分比均运行时 round() 计算）。产出 github-trending-2026-12-29.html/.md（亮暗主题、10 条洞察），index.html 更新至 **153 期**，nav 注入 153 页。
+- **GitHub 推送（安全命令一次成功）**：单 commit **c6ddc70**（158 files）。Contents API blob sha 逐一 MATCH：index deb69c55、日报 HTML 0ce1d8ff、日报 MD 99c5129d；远端 main = 本地 HEAD = c6ddc70。
+- **小程序云库同步（成功，单条 upsert 一次通过）**：make_sync_1229.py 生成 3,083 字符 dollar-quoting upsert，`sql` 参数直传。回读校验：report_date=2026-12-29、title 正确、total_today=12682、repo_count=11、jsonb_array_length=11、gain_sum=12682、ranks 1..11、desc 全部非空；top1=Panniantong/Agent-Reach(+2232)；历史行完好。
+- **数据结论**：智能体从信息入口延伸到「真实世界执行」：+12,682（11 仓库），较 12-28（+9,501/13）回升约 **33%**，为 12-23 以来最高。涨星冠军 `Panniantong/Agent-Reach`(+2,232) ≠ 原始榜单首位 `0x0funky/agent-sprite-forge`(+1,492，重排第 4)。前三占 **44%**、前六 **65%**，头尾差约 4 倍；唯一 10 万+ 为 Agent-Reach 128,942，MinerU 88,521 逼近 9 万；无 100 万+。新面孔 2（agent-wechat、Decepticon）、延续 9、掉榜 4。
+
