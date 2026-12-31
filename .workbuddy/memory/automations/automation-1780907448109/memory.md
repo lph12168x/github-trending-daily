@@ -828,3 +828,11 @@
 - **小程序云库同步（成功，单条 upsert 一次通过）**：make_sync_1229.py 生成 3,083 字符 dollar-quoting upsert，`sql` 参数直传。回读校验：report_date=2026-12-29、title 正确、total_today=12682、repo_count=11、jsonb_array_length=11、gain_sum=12682、ranks 1..11、desc 全部非空；top1=Panniantong/Agent-Reach(+2232)；历史行完好。
 - **数据结论**：智能体从信息入口延伸到「真实世界执行」：+12,682（11 仓库），较 12-28（+9,501/13）回升约 **33%**，为 12-23 以来最高。涨星冠军 `Panniantong/Agent-Reach`(+2,232) ≠ 原始榜单首位 `0x0funky/agent-sprite-forge`(+1,492，重排第 4)。前三占 **44%**、前六 **65%**，头尾差约 4 倍；唯一 10 万+ 为 Agent-Reach 128,942，MinerU 88,521 逼近 9 万；无 100 万+。新面孔 2（agent-wechat、Decepticon）、延续 9、掉榜 4。
 
+## 2026-12-30 (v141)
+- **抓取（直连一次即通）**：plain DNS rc=0、546,733 字节（磁盘 546,786）、`</html>` 完整、**11 个 Box-row**，mtime 12:31:34 > 抓前，新鲜度成立。WebFetch since=daily 独立视图 11 仓库/顺序/stars-today 逐项匹配，原始合计 **+12,696**。
+- **收录与判定**：全部 11 仓库收录，无政治敏感、无 VPN / 代理 / 规避访问服务类。Decepticon、agent-wechat 沿用 12-29 README 核验结论，HeyPuter/everything 沿用 12-28 判定；raea / impeccable / hermes-agent 经 GitHub API 元数据核验。AI 显式白名单 **9/11**，非 AI 2：agent-wechat、HeyPuter/everything。语言 Python(5)/Rust(2)/TS/Go/Shell/JS 各 1，色表齐全。
+- **生成**：`gen_today_v141.py`（复用 v26 引擎，百分比均运行时 round() 计算）。产出 github-trending-2026-12-30.html/.md（亮暗主题、10 条洞察），index.html 更新至 **154 期**，nav 注入 154 页。
+- **GitHub 推送（安全命令一次成功）**：单 commit **5a6b03b**（160 files）。Contents API blob sha 逐一 MATCH：index 32bd277a、日报 HTML 5ff01e69、日报 MD 6d88dcf1；远端 main = 本地 HEAD = 5a6b03b。
+- **小程序云库同步（成功，单条 upsert 直传 sql 一次通过）**：make_sync_1230.py 生成 2,973 字符 dollar-quoting upsert。回读校验：report_date=2026-12-30、title 正确、total_today=12696、repo_count=11、jsonb_array_length=11、gain_sum=12696、desc 长度 54~129 无损、names 顺序与日报一致；历史行完好。
+- **数据结论**：智能体技能矩阵与「真实世界入口」双线并进：+12,696（11 仓库），与 12-29 基本持平，连续两日站稳 1.2 万档。涨星冠军 `BitterSecurity/Decepticon`(+2,508) ≠ 原始榜单首位 `0x0funky/agent-sprite-forge`(+2,086，重排第 2)。前三占 **51%**、前六 **83%**，头尾差约 9 倍；4 座 10 万+：mattpocock/skills 361,114、hermes-agent 277,631、impeccable 133,180、Agent-Reach 130,532，ragflow 96,790 逼近 10 万；无 100 万+。延续 5、新进/回归 6、掉榜 6。
+
