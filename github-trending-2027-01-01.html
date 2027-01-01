@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Trending 2027年1月1日 · 每日简报</title>
+  <style>
+:root{
+  --bg:#f6f7f9; --bg-soft:#eceff3; --card:#ffffff; --ink:#0b0f17; --muted:#5a6472;
+  --line:#e5e8ee; --accent:#6d5efc; --accent-2:#13c2a3;
+  --gold:#f6b73c; --silver:#9aa7b8; --bronze:#cd8a5c;
+  --shadow-sm:0 1px 2px rgba(16,24,40,.05); --shadow:0 6px 24px rgba(16,24,40,.08);
+  --shadow-lg:0 16px 40px rgba(16,24,40,.12); --radius:18px;
+}
+[data-theme="dark"]{
+  --bg:#080b10; --bg-soft:#0e131b; --card:#10151e; --ink:#e8edf4; --muted:#8a96a8;
+  --line:#1c2531; --accent:#8b7bff; --accent-2:#22d3b0;
+  --gold:#ffcc5c; --silver:#aab6c6; --bronze:#d99a6c;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.3); --shadow:0 8px 28px rgba(0,0,0,.4);
+  --shadow-lg:0 18px 44px rgba(0,0,0,.5); --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC',Helvetica,Arial,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;
+  transition:background .3s,color .3s;min-height:100vh}
+a{color:inherit}
+.toggle{position:absolute;top:20px;right:22px;z-index:3;display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;padding:8px 14px;
+  border-radius:999px;cursor:pointer;font-size:.85rem;font-weight:600;transition:.2s}
+.toggle:hover{background:rgba(255,255,255,.18)}
+.hero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:74px 24px 60px;
+  background:
+    radial-gradient(900px 420px at 12% -30%, rgba(109,94,252,.35), transparent 60%),
+    radial-gradient(820px 420px at 92% -10%, rgba(19,194,163,.28), transparent 55%),
+    linear-gradient(135deg,#0a0e16 0%,#0f1420 55%,#0a0e16 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:46px 46px;
+  -webkit-mask-image:radial-gradient(720px 380px at 50% 0%,#000,transparent 75%);
+          mask-image:radial-gradient(720px 380px at 50% 0%,#000,transparent 75%)}
+.hero-inner{position:relative;z-index:1;max-width:920px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.14em;
+  text-transform:uppercase;color:rgba(255,255,255,.72);background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.16);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:2.6rem;font-weight:800;letter-spacing:-.02em;margin-bottom:10px;
+  background:linear-gradient(180deg,#fff,#cdd3e0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{color:rgba(255,255,255,.74);font-size:1.05rem}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);
+  border-radius:16px;padding:16px 22px;min-width:132px}
+.stat .n{font-size:1.7rem;font-weight:800;background:linear-gradient(90deg,#fff,#b9c0d4);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .l{font-size:.78rem;color:rgba(255,255,255,.66);margin-top:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.backnav{max-width:960px;margin:22px auto 0;padding:0 20px}
+.backnav a{display:inline-flex;align-items:center;gap:6px;color:var(--muted);text-decoration:none;
+  font-size:.9rem;font-weight:600;transition:.15s}
+.backnav a:hover{color:var(--accent)}
+.section{margin:46px auto}
+.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.section-head h2{font-size:1.4rem;font-weight:800;letter-spacing:-.01em}
+.section-head .hint{font-size:.85rem;color:var(--muted)}
+.repo{position:relative;display:grid;grid-template-columns:56px 1fr;gap:18px;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px 20px 24px;margin-bottom:14px;
+  box-shadow:var(--shadow-sm);transition:transform .18s ease,border-color .18s,box-shadow .18s}
+.repo:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow-lg)}
+.repo::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:4px;border-radius:0 4px 4px 0;
+  background:var(--stripe,#cbd2dc)}
+.rank{width:56px;height:56px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:1.15rem;background:var(--bg-soft);color:var(--muted);border:1px solid var(--line)}
+.repo.top1 .rank{background:linear-gradient(145deg,#fff3d1,#ffe39a);color:#9a6b00;border-color:#f3d27a}
+.repo.top2 .rank{background:linear-gradient(145deg,#f2f5f9,#dde4ee);color:#5b6b7e;border-color:#cfd8e4}
+.repo.top3 .rank{background:linear-gradient(145deg,#fbe7d6,#f0c9a6);color:#92552a;border-color:#e6c09a}
+.r-main{min-width:0}
+.r-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.r-name{font-size:1.12rem;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.r-name:hover{color:var(--accent)}
+.r-name .owner{color:var(--muted);font-weight:500}
+.gain{margin-left:auto;font-size:.82rem;font-weight:700;color:#fff;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:5px 13px;border-radius:999px;
+  white-space:nowrap;box-shadow:var(--shadow-sm)}
+.r-desc{font-size:.92rem;color:var(--muted);line-height:1.6;margin-bottom:12px}
+.r-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+.lang{display:inline-flex;align-items:center;gap:7px}
+.lang .dot{width:11px;height:11px;border-radius:50%}
+.r-meta b{color:var(--ink);font-weight:700}
+.lang-list{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.lrow{display:flex;align-items:center;gap:12px}
+.lname{width:108px;flex-shrink:0;font-size:.88rem;color:var(--ink);font-weight:600;display:flex;align-items:center;gap:7px}
+.lname .dot{width:10px;height:10px;border-radius:50%}
+.ltrack{flex:1;height:9px;background:var(--bg-soft);border-radius:999px;overflow:hidden}
+.lfill{height:100%;border-radius:999px;background:var(--c,var(--accent))}
+.lcount{width:54px;text-align:right;font-size:.82rem;color:var(--muted);font-weight:600}
+.insights{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;
+  box-shadow:var(--shadow-sm)}
+.insights ul{list-style:none;display:grid;gap:12px;margin-top:6px}
+.insights li{position:relative;padding-left:26px;color:var(--muted);line-height:1.6}
+.insights li::before{content:"\25B9";position:absolute;left:0;top:0;color:var(--accent);font-weight:800}
+.insights li b{color:var(--ink)}
+.footer{margin-top:56px;border-top:1px solid var(--line);padding:30px 24px;text-align:center;
+  color:var(--muted);font-size:.85rem;line-height:1.8}
+.footer a{color:var(--accent);text-decoration:none}
+.footer a:hover{text-decoration:underline}
+.archive{max-width:1000px;margin:0 auto;padding:0 20px}
+.month{margin:46px auto 6px;font-size:1.15rem;font-weight:800;color:var(--ink);display:flex;align-items:center;gap:10px}
+.month::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-top:18px}
+.day{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;padding:18px 20px;text-decoration:none;color:inherit;transition:.18s;position:relative;overflow:hidden}
+.day:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow-lg)}
+.day .d-date{font-size:1.08rem;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.day .d-sub{font-size:.82rem;color:var(--muted)}
+.day .d-bar{margin-top:10px;height:6px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+.badge-new{position:absolute;top:13px;right:13px;font-size:.66rem;font-weight:700;color:#fff;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:3px 9px;border-radius:999px;
+  letter-spacing:.04em}
+@media(max-width:680px){
+  .hero h1{font-size:1.9rem}
+  .lang-list{grid-template-columns:1fr}
+  .repo{grid-template-columns:48px 1fr;gap:14px;padding:16px 16px 16px 20px}
+  .rank{width:48px;height:48px;font-size:1rem}
+  .gain{margin-left:0}
+}
+
+.pagenav{max-width:960px;margin:22px auto;padding:0 20px;display:flex;gap:10px;flex-wrap:wrap}
+.pagenav a,.pagenav span{display:inline-flex;align-items:center;gap:6px;text-decoration:none;
+  font-size:.86rem;font-weight:600;padding:8px 14px;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--muted);transition:.15s}
+.pagenav a:hover{color:var(--accent);border-color:var(--accent);transform:translateY(-1px)}
+.pagenav .pn-home{color:var(--accent);border-color:var(--accent)}
+.pagenav .pn-latest{color:var(--accent-2);border-color:var(--accent-2)}
+.pagenav .disabled{opacity:.4;pointer-events:none}
+@media(max-width:680px){.pagenav{gap:8px}.pagenav a,.pagenav span{padding:7px 11px;font-size:.8rem}}
+
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <button class="toggle" onclick="toggleTheme()" id="themeBtn">🌙 Dark</button>
+    <div class="hero-inner">
+      <span class="eyebrow">📈 GitHub Trending</span>
+      <h1>每日热门仓库简报</h1>
+      <p class="sub">2027年1月1日 · 共 11 个仓库登上 Trending · 今日新增 +7,981 Stars</p>
+      <div class="stats">
+        <div class="stat"><div class="n">11</div><div class="l">Trending 仓库</div></div>
+        <div class="stat"><div class="n">+7,981</div><div class="l">今日新增 Stars</div></div>
+        <div class="stat"><div class="n">5</div><div class="l">编程语言</div></div>
+      </div>
+    </div>
+  </header>
+<!--PAGENAV-START-->
+  <nav class="pagenav"><a class="pn-prev" href="github-trending-2026-12-31.html">← 上一个</a><a class="pn-home" href="index.html">🏠 主页</a><span class="disabled">⚡ 最新</span><span class="disabled">下一个 →</span></nav>
+  <!--PAGENAV-END-->
+
+  <div class="wrap section">
+    <div class="section-head"><h2>🔥 今日热门</h2><span class="hint">按今日新增 Star 排序</span></div>
+    <div class="repo top1" style="--stripe:#CE422B">
+      <div class="rank">#1</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank"><span class="owner">physicsdolphin/</span>nv-uefi-unlocker</a>
+          <span class="gain">+1,774 ★ 今日</span>
+        </div>
+        <p class="r-desc">面向 NVIDIA GPU 的 UEFI 预驱动解锁工具，经 SEC2 清理、FWSEC/WPR2 处理与签名 Booter 解锁 SS、ReBAR、GPC/TPC 等限制，覆盖 Windows、Linux 与 Hackintosh，已在 RTX 20/30/40 与 GTX 16 系列验证；延续在榜，今日涨星第一，属硬件固件调校而非网络访问规避。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#CE422B"></span>Rust</span>
+          <span>★ <b>7,976</b></span>
+          <span>今日 <b>+1,774</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo top2" style="--stripe:#89E051">
+      <div class="rank">#2</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/mattpocock/skills" target="_blank"><span class="owner">mattpocock/</span>skills</a>
+          <span class="gain">+1,489 ★ 今日</span>
+        </div>
+        <p class="r-desc">Matt Pocock 公开的 .agents 技能目录，收录面向真实工程场景的编码智能体技能与工作流规范；连续第三日在榜，以 363,734 星居今日 10 万+ 阵营首位，原始榜单第 2。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#89E051"></span>Shell</span>
+          <span>★ <b>363,734</b></span>
+          <span>今日 <b>+1,489</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo top3" style="--stripe:#3776AB">
+      <div class="rank">#3</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/0x0funky/agent-sprite-forge" target="_blank"><span class="owner">0x0funky/</span>agent-sprite-forge</a>
+          <span class="gain">+1,260 ★ 今日</span>
+        </div>
+        <p class="r-desc">面向智能体的技能集，可把一句需求转化为 2D 游戏美术素材（角色、动作、地图）乃至可在浏览器直接游玩的完整小游戏；连续第七日在榜，今日位居 GitHub 原始榜单首位、按新增列第 3。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>16,084</b></span>
+          <span>今日 <b>+1,260</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3178C6">
+      <div class="rank">#4</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/firecrawl/firecrawl" target="_blank"><span class="owner">firecrawl/</span>firecrawl</a>
+          <span class="gain">+1,189 ★ 今日</span>
+        </div>
+        <p class="r-desc">面向智能体的网页知识基础设施，把网站内容转化为可供智能体调用的结构化数据，并连接其 Alexandria 知识库；连续第二日在榜，以 227,488 星居今日高星阵营第二。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span>★ <b>227,488</b></span>
+          <span>今日 <b>+1,189</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3776AB">
+      <div class="rank">#5</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/opendatalab/MinerU" target="_blank"><span class="owner">opendatalab/</span>MinerU</a>
+          <span class="gain">+968 ★ 今日</span>
+        </div>
+        <p class="r-desc">把 PDF、Office 等复杂文档转换为面向大模型的 Markdown/JSON，为智能体工作流提供结构化语料；连续第二日在榜，距 10 万星仅约 9,300。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>90,694</b></span>
+          <span>今日 <b>+968</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3776AB">
+      <div class="rank">#6</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/bytedance/deer-flow" target="_blank"><span class="owner">bytedance/</span>deer-flow</a>
+          <span class="gain">+376 ★ 今日</span>
+        </div>
+        <p class="r-desc">字节跳动开源的长周期 SuperAgent 智能体框架，集成沙箱、记忆、工具、技能、子智能体与消息网关，可承担从研究、编码到内容创作、耗时数分钟至数小时的多层级任务；本自动化记录首现。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>88,373</b></span>
+          <span>今日 <b>+376</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3178C6">
+      <div class="rank">#7</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/shinyobjectz/raea" target="_blank"><span class="owner">shinyobjectz/</span>raea</a>
+          <span class="gain">+318 ★ 今日</span>
+        </div>
+        <p class="r-desc">Render Anything Engine：用自然语言告诉 AI 要创作什么，基于 TypeScript、Solid 与 Three.js 在本机 GPU 上渲染视频、动态图形、3D 与游戏，支持 macOS、Linux 与 Windows；回归榜单（上次 12-30）。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span>★ <b>9,730</b></span>
+          <span>今日 <b>+318</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3776AB">
+      <div class="rank">#8</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/OpenBMB/MiniCPM-o" target="_blank"><span class="owner">OpenBMB/</span>MiniCPM-o</a>
+          <span class="gain">+213 ★ 今日</span>
+        </div>
+        <p class="r-desc">面壁智能开源的全模态实时交互模型，主打「边看、边听、边说、边思考与行动」，覆盖视觉、语音与文本一体化的原生全双工智能体能力；本自动化记录首现。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>28,105</b></span>
+          <span>今日 <b>+213</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3178C6">
+      <div class="rank">#9</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/KeygraphHQ/shannon" target="_blank"><span class="owner">KeygraphHQ/</span>shannon</a>
+          <span class="gain">+207 ★ 今日</span>
+        </div>
+        <p class="r-desc">面向 Web 应用与 API 的 AI 渗透测试智能体，分析源代码、识别攻击路径并执行真实漏洞利用以在生产前验证风险；回归榜单（上次 12-15），用于授权安全测试，原始榜单第 3。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span>★ <b>56,069</b></span>
+          <span>今日 <b>+207</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#3776AB">
+      <div class="rank">#10</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/soxoj/maigret" target="_blank"><span class="owner">soxoj/</span>maigret</a>
+          <span class="gain">+152 ★ 今日</span>
+        </div>
+        <p class="r-desc">开源 OSINT 用户名侦查工具，可依据单一用户名从约 3 万个网站聚合公开账户画像与线索；本自动化记录首现，与 sherlock 同属公开信息收集类工具。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span>★ <b>43,050</b></span>
+          <span>今日 <b>+152</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="repo" style="--stripe:#00ADD8">
+      <div class="rank">#11</div>
+      <div class="r-main">
+        <div class="r-head">
+          <a class="r-name" href="https://github.com/hatchet-dev/hatchet" target="_blank"><span class="owner">hatchet-dev/</span>hatchet</a>
+          <span class="gain">+35 ★ 今日</span>
+        </div>
+        <p class="r-desc">面向后台任务、AI 智能体与持久化工作流的编排引擎，提供任务调度、重试、可观测性与分布式执行能力；本自动化记录首现，今日新增仅 +35 Stars 却列原始榜单第 8，印证榜单排序不只看当日增量。</p>
+        <div class="r-meta">
+          <span class="lang"><span class="dot" style="background:#00ADD8"></span>Go</span>
+          <span>★ <b>8,812</b></span>
+          <span>今日 <b>+35</b></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap section">
+    <div class="section-head"><h2>📊 编程语言分布</h2></div>
+    <div class="lang-list">
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#3776AB"></span>Python</span>
+          <span class="ltrack"><span class="lfill" style="--c:#3776AB;width:100%"></span></span>
+          <span class="lcount">5 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#3178C6"></span>TypeScript</span>
+          <span class="ltrack"><span class="lfill" style="--c:#3178C6;width:60%"></span></span>
+          <span class="lcount">3 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#00ADD8"></span>Go</span>
+          <span class="ltrack"><span class="lfill" style="--c:#00ADD8;width:20%"></span></span>
+          <span class="lcount">1 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#CE422B"></span>Rust</span>
+          <span class="ltrack"><span class="lfill" style="--c:#CE422B;width:20%"></span></span>
+          <span class="lcount">1 个</span>
+        </div>
+        <div class="lrow">
+          <span class="lname"><span class="dot" style="background:#89E051"></span>Shell</span>
+          <span class="ltrack"><span class="lfill" style="--c:#89E051;width:20%"></span></span>
+          <span class="lcount">1 个</span>
+        </div>
+    </div>
+  </div>
+  <div class="wrap section">
+    <div class="insights">
+      <div class="section-head"><h2>💡 今日看点</h2></div>
+      <ul>
+<li><b>涨星冠军为硬件调校项目，与 GitHub 原始榜单首位不一致</b>：physicsdolphin/nv-uefi-unlocker（+1,774）登顶今日新增，mattpocock/skills（+1,489）与 agent-sprite-forge（+1,260）分列第 2、3；而 GitHub 原始榜单首位是 agent-sprite-forge（+1,260，按新增列第 3），第 2 为 mattpocock/skills（+1,489），第 3 为 KeygraphHQ/shannon（+207，按新增列第 9）。原始榜单顺序 ≠ 今日涨幅排序，本报告统一按今日新增 Star 降序呈现。</li>
+<li><b>元旦热度较上一期回落约 50.4%，为 12-21 以来最低</b>：收录 11 个仓库、合计新增 <b>+7,981</b> Stars，较 12-31（+16,098 / 15 仓库）回落约 50.4%，席位减少 4 个。近期走势：12-25 +12,075 → 12-26 +10,905 → 12-27 +9,356 → 12-28 +9,501 → 12-29 +12,682 → 12-30 +12,696 → 12-31 +16,098 → 今日 +7,981；假期效应下增量明显收敛。</li>
+<li><b>前三贡献 57%、前六占 88%</b>：前三（nv-uefi-unlocker、mattpocock/skills、agent-sprite-forge）合计 +4,523 Stars，前六再加 firecrawl、MinerU、deer-flow 合计 +7,056，其余 5 个项目合计仅 +925；尾仓 hatchet-dev/hatchet 为 +35，头尾差距约 51 倍，增量高度集中于头部。</li>
+<li><b>语言分布：Python（5）、TypeScript（3）、Go（1）、Rust（1）、Shell（1）</b>：Python 以 5 席居首，TypeScript 3 席次之，Shell、Rust、Go 各 1 席；全部语言色已内置于引擎，无灰色回退。</li>
+<li><b>榜单换血：延续 5、回归 2、新进 4、掉榜 10</b>：相对 12-31，agent-sprite-forge、mattpocock/skills、MinerU、firecrawl、nv-uefi-unlocker 延续在榜；回归 shinyobjectz/raea（上次 12-30）与 KeygraphHQ/shannon（上次 12-15）；新面孔为 bytedance/deer-flow、OpenBMB/MiniCPM-o、soxoj/maigret、hatchet-dev/hatchet；cursor/plugins、Decepticon、impeccable、agent-wechat、hermes-agent、ragflow、superpowers、Moltskin-Browser、OpenBMB/VoxCPM、marketingskills 退出，换手率约 55%。</li>
+<li><b>AI / Agent 相关 9/11（显式白名单）</b>：skills、agent-sprite-forge、firecrawl、MinerU、deer-flow、raea、MiniCPM-o、shannon、hatchet。非 AI 2 项为 nv-uefi-unlocker（NVIDIA GPU UEFI 固件解锁工具，硬件调校本体、非 AI 产品（沿用 12-31 判定））、maigret（OSINT 用户名公开信息聚合工具，按 sherlock 先例不计 AI）。hatchet-dev/hatchet 因将「AI 智能体」与后台任务、持久化工作流并列为核心编排目标，按智能体基础设施口径计入；OpenBMB/MiniCPM-o 为原生全双工全模态智能体模型，KeygraphHQ/shannon 为 AI 渗透测试智能体，均计入 AI。</li>
+<li><b>主题观察：硬件调校领跑，智能体技能、编排与安全三线并行</b>：nv-uefi-unlocker 以低星高增夺魁，代表 GPU 固件与硬件调校方向；技能层由 mattpocock/skills、agent-sprite-forge 延续，firecrawl 与 MinerU 负责网页及文档知识供给，deer-flow 与 hatchet 分别从长周期 SuperAgent 与持久化编排切入，MiniCPM-o 补足原生全模态交互，raea 主打本机 GPU 渲染创作，shannon 面向授权渗透测试；maigret 则是经典 OSINT 工具回归。</li>
+<li><b>里程碑与高星仓库</b>：2 座 10 万+ 同榜——mattpocock/skills 363,734、firecrawl 227,488；opendatalab/MinerU 90,694（距 10 万约 9,300）与 bytedance/deer-flow 88,373 紧随；低星高增代表为 physicsdolphin/nv-uefi-unlocker（7,976 星 +1,774）与 shinyobjectz/raea（9,730 星 +318）。无 100 万+ 星项目。</li>
+<li><b>内容口径核验</b>：今日 11 个仓库全部收录，无政治敏感、无 VPN / 代理 / 规避访问服务类、无绕过 AI 安全防护类。KeygraphHQ/shannon 为授权渗透测试工具（沿用 Decepticon 先例），soxoj/maigret 为公开信息 OSINT 工具（沿用 sherlock 先例），physicsdolphin/nv-uefi-unlocker 沿用 12-31 硬件固件调校判定，均以中性技术口径收录。</li>
+<li><b>数据可信度</b>：原始 HTML 为 549,339 字节、以 &lt;/html&gt; 完整闭合、含 11 个 Box-row，且 mtime 校验为本轮新写入；WebFetch 的 since=daily 独立视图逐项匹配全部 11 个仓库、顺序与今日新增，合计同为 +7,981。累计 Star 以原始 HTML 为准。</li>
+      </ul>
+    </div>
+  </div>
+  <!--PAGENAV-START-->
+  <nav class="pagenav"><a class="pn-prev" href="github-trending-2026-12-31.html">← 上一个</a><a class="pn-home" href="index.html">🏠 主页</a><span class="disabled">⚡ 最新</span><span class="disabled">下一个 →</span></nav>
+  <!--PAGENAV-END-->
+<div class="footer">
+    🔗 数据来源 <a href="https://github.com/trending" target="_blank">GitHub Trending</a> · 自动生成于 2027年1月1日 CST<br>
+    由 <a href="https://github.com/lph12168x" target="_blank">@lph12168x</a> 维护 · <a href="index.html">日报列表</a>
+  </div>
+  <script>
+    (function(){var t=localStorage.getItem("gh-trending-theme");
+      if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");
+        document.getElementById("themeBtn").innerHTML="☀️ Light";}})();
+    function toggleTheme(){var d=document.documentElement.getAttribute("data-theme")==="dark";
+      if(d){document.documentElement.removeAttribute("data-theme");localStorage.setItem("gh-trending-theme","light");
+        document.getElementById("themeBtn").innerHTML="🌙 Dark";}
+      else{document.documentElement.setAttribute("data-theme","dark");localStorage.setItem("gh-trending-theme","dark");
+        document.getElementById("themeBtn").innerHTML="☀️ Light";}}
+  </script>
+
+</body>
+</html>

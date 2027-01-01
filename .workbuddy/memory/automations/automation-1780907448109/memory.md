@@ -836,3 +836,11 @@
 - **小程序云库同步（成功，单条 upsert 直传 sql 一次通过）**：make_sync_1230.py 生成 2,973 字符 dollar-quoting upsert。回读校验：report_date=2026-12-30、title 正确、total_today=12696、repo_count=11、jsonb_array_length=11、gain_sum=12696、desc 长度 54~129 无损、names 顺序与日报一致；历史行完好。
 - **数据结论**：智能体技能矩阵与「真实世界入口」双线并进：+12,696（11 仓库），与 12-29 基本持平，连续两日站稳 1.2 万档。涨星冠军 `BitterSecurity/Decepticon`(+2,508) ≠ 原始榜单首位 `0x0funky/agent-sprite-forge`(+2,086，重排第 2)。前三占 **51%**、前六 **83%**，头尾差约 9 倍；4 座 10 万+：mattpocock/skills 361,114、hermes-agent 277,631、impeccable 133,180、Agent-Reach 130,532，ragflow 96,790 逼近 10 万；无 100 万+。延续 5、新进/回归 6、掉榜 6。
 
+## 2026-12-31 (v142)
+- **抓取（直连一次即通）**：plain DNS rc=0、605,674 字节（磁盘 605,685）、`</html>` 完整、**16 个 Box-row**，mtime 12:31:36 > 抓前，新鲜度成立。WebFetch since=daily 独立视图 16 仓库/顺序/stars-today 逐项匹配，原始合计 **+17,262**。
+- **内容判定**：按「绕过 AI 安全防护类」既有口径**剔除 togg53192-cmd/jailbreaks（+1,164，越狱提示词合集）**，收录 15 个、**+16,098**。无政治敏感、无 VPN / 代理 / 规避访问服务类。Decepticon / agent-wechat 沿用 12-29 README 核验结论，Moltskin-Browser 沿用 12-28 结论；nv-uefi-unlocker（NVIDIA GPU UEFI 固件解锁）属硬件调校，按 AnyPS5 / HermesEnabler 先例中性收录。AI 显式白名单 **12/15**，非 AI 3：nv-uefi-unlocker、agent-wechat（今日主语言标注 HTML）、Moltskin-Browser。语言 Python(6)/TS(2)/Shell(2)/Rust(2)/HTML/Go/JS 各 1，色表齐全。
+- **生成**：`gen_today_v142.py`（复用 v26 引擎，百分比均运行时 round() 计算）。产出 github-trending-2026-12-31.html/.md（亮暗主题、10 条洞察），index.html 更新至 **155 期**、nav 注入 155 页。
+- **GitHub 推送（安全命令一次成功）**：单 commit **723f71d**（含历史页 nav 更新）。Contents API blob sha 逐一 MATCH：index 228cdb2d、日报 HTML a200fa83、日报 MD 98a9edca；远端 main = 本地 HEAD = 723f71d。
+- **小程序云库同步（成功，单条 upsert 以 sqlBase64 一次通过）**：make_sync_1231.py 生成 4,008 字符 dollar-quoting upsert → sync_1231.b64。回读校验：report_date=2026-12-31、title 正确、total_today=16098、repo_count=15、jsonb_array_length=15、gain_sum=16098、desc 长度 52~167 无损、names 顺序与日报一致；历史行完好。
+- **数据结论**：官方插件规范入场，技能栈继续扩张：+16,098（15 仓库），较 12-30（+12,696/11）回升约 **26.8%**，为 12-23 以来最高。涨星冠军 `cursor/plugins`(+2,574) **同时位居 GitHub 原始榜单首位**（合并表述场景），第二 agent-sprite-forge(+2,326，连续第六日在榜)，第三 Decepticon(+2,052)。前三占 **43%**、前六 **74%**，头尾差约 8 倍；4 座 10 万+：mattpocock/skills 362,626、superpowers 346,231、hermes-agent 278,329、firecrawl 226,571，ragflow 97,300 逼近 10 万；无 100 万+。延续 7、新进 1、回归 7、掉榜 4。
+
